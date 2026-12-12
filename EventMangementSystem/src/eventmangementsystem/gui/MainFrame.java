@@ -501,6 +501,25 @@ public class MainFrame extends javax.swing.JFrame {
     }
 
     /**
+     * Opens one teammate screen on its page (used by the EVENTIFY sidebar:
+     * Events, Bookings and Reports go to the real screens instead of placeholders).
+     * Returns false, after telling the user, when the role may not open that page.
+     */
+    public boolean openTeamScreen(String page, java.util.function.Supplier<javax.swing.JFrame> screen) {
+        if (!navigation.canShow(page)) {
+            JOptionPane.showMessageDialog(this,
+                    "You do not have access to this page.",
+                    "Event Management System", JOptionPane.WARNING_MESSAGE);
+            return false;
+        }
+        TeamScreenPage host = NavigationManager.ATTENDEE_DASHBOARD.equals(page) ? attendeePage
+                : NavigationManager.COMMERCE.equals(page) ? commercePage : organizerPage;
+        host.showScreen(screen.get());
+        navigation.show(page);
+        return true;
+    }
+
+    /**
      * Where a screen opened by another screen (ScreenHost.open) is shown:
      * the teammate's page that is open now (Rawan's menu opening a screen).
      */

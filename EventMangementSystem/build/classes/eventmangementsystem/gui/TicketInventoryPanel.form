@@ -193,17 +193,11 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblInventoryHint">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Type your Organizer ID and the Event ID, then press Load."/>
       </Properties>
     </Component>
     <Component class="javax.swing.JLabel" name="lblOrganizer">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Organizer ID:"/>
       </Properties>
     </Component>
@@ -214,9 +208,6 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblEvent">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Event ID:"/>
       </Properties>
     </Component>
@@ -251,7 +242,7 @@
       <AuxValues>
         <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
       </AuxValues>
-    
+
       <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
       <SubComponents>
         <Component class="javax.swing.JTable" name="tblTypes">
@@ -260,9 +251,6 @@
     </Container>
     <Component class="javax.swing.JLabel" name="lblCapacity">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value=" "/>
       </Properties>
     </Component>
@@ -279,9 +267,6 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblTypeId">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Type ID:"/>
       </Properties>
     </Component>
@@ -289,9 +274,6 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblTypeName">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Name:"/>
       </Properties>
     </Component>
@@ -299,9 +281,6 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblPrice">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Price (EGP):"/>
       </Properties>
     </Component>
@@ -309,9 +288,6 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblTypeCapacity">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Capacity:"/>
       </Properties>
     </Component>
@@ -398,17 +374,11 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblSeatCount">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value=" "/>
       </Properties>
     </Component>
     <Component class="javax.swing.JLabel" name="lblZone">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Zone:"/>
       </Properties>
     </Component>
@@ -419,9 +389,6 @@
     </Component>
     <Component class="javax.swing.JLabel" name="lblSeatIds">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Seats:"/>
       </Properties>
     </Component>

@@ -602,7 +602,7 @@
                     </CompundBorder>
                   </Border>
                 </Property>
-                <Property name="toolTipText" type="java.lang.String" value="Pending integration with NotificationService (Rawan)"/>
+                <Property name="toolTipText" type="java.lang.String" value="Open notifications (NotificationService)"/>
               </Properties>
               <Constraints>
                 <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignGridBagLayout" value="org.netbeans.modules.form.compat2.layouts.DesignGridBagLayout$GridBagConstraintsDescription">

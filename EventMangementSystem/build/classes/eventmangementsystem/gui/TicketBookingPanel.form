@@ -41,7 +41,7 @@
   </Layout>
   <SubComponents>
     <Container class="javax.swing.JPanel" name="pnlChoose">
-    
+
       <Layout>
         <DimensionLayout dim="0">
           <Group type="103" groupAlignment="0" attributes="0">
@@ -184,9 +184,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblEventId">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Event ID:"/>
           </Properties>
         </Component>
@@ -214,17 +211,11 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblEventName">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="No event loaded yet."/>
           </Properties>
         </Component>
         <Component class="javax.swing.JLabel" name="lblType">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Ticket type:"/>
           </Properties>
         </Component>
@@ -235,9 +226,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblQuantity">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Quantity:"/>
           </Properties>
         </Component>
@@ -245,17 +233,11 @@
         </Component>
         <Component class="javax.swing.JCheckBox" name="chkGroup">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Group booking (invite friends after paying)"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JLabel" name="lblSeats">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Seats:"/>
           </Properties>
         </Component>
@@ -263,7 +245,7 @@
           <AuxValues>
             <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
           </AuxValues>
-        
+
           <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
           <SubComponents>
             <Component class="javax.swing.JList" name="lstSeats">
@@ -275,17 +257,11 @@
         </Container>
         <Component class="javax.swing.JLabel" name="lblSeatHint">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value=" "/>
           </Properties>
         </Component>
         <Component class="javax.swing.JLabel" name="lblTotalCaption">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Total:"/>
           </Properties>
         </Component>
@@ -334,7 +310,7 @@
       </SubComponents>
     </Container>
     <Container class="javax.swing.JPanel" name="pnlPay">
-    
+
       <Layout>
         <DimensionLayout dim="0">
           <Group type="103" groupAlignment="0" attributes="0">
@@ -440,7 +416,7 @@
           <AuxValues>
             <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
           </AuxValues>
-        
+
           <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
           <SubComponents>
             <Component class="javax.swing.JTextArea" name="txtSummary">
@@ -474,7 +450,7 @@
             <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
               <Color blue="f2" green="f2" red="f2" type="rgb"/>
             </Property>
-            <Property name="text" type="java.lang.String" value="Pay (Test Payment)"/>
+            <Property name="text" type="java.lang.String" value="Pay"/>
           </Properties>
           <Events>
             <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnPayActionPerformed"/>
@@ -529,9 +505,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblInviteHint">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="One free ticket per e-mail. Separate e-mails with commas."/>
           </Properties>
         </Component>

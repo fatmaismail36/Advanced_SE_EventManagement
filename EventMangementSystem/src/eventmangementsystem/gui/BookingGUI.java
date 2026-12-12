@@ -40,11 +40,9 @@ public class BookingGUI extends javax.swing.JFrame {
     private void initComponents() {
 
         pnlHeader = new javax.swing.JPanel();
-        pnlBook = new javax.swing.JPanel();
-        pnlSetup = new javax.swing.JPanel();
-        scrOutput = new javax.swing.JScrollPane();
         lblHeaderTitle = new javax.swing.JLabel();
         lblHeaderSub = new javax.swing.JLabel();
+        pnlBook = new javax.swing.JPanel();
         lblBookTitle = new javax.swing.JLabel();
         lblBook1 = new javax.swing.JLabel();
         txtAttendeeId = new javax.swing.JTextField();
@@ -58,6 +56,7 @@ public class BookingGUI extends javax.swing.JFrame {
         txtBookingId = new javax.swing.JTextField();
         lblBook6 = new javax.swing.JLabel();
         txtEmail = new javax.swing.JTextField();
+        pnlSetup = new javax.swing.JPanel();
         lblSetupTitle = new javax.swing.JLabel();
         lblSetup1 = new javax.swing.JLabel();
         txtTypeName = new javax.swing.JTextField();
@@ -71,6 +70,7 @@ public class BookingGUI extends javax.swing.JFrame {
         txtInvitationId = new javax.swing.JTextField();
         lblSetup6 = new javax.swing.JLabel();
         txtAvailable = new javax.swing.JTextField();
+        scrOutput = new javax.swing.JScrollPane();
         txtOutput = new javax.swing.JTextArea();
         btnAddType = new javax.swing.JButton();
         btnShowTypes = new javax.swing.JButton();
@@ -98,56 +98,44 @@ public class BookingGUI extends javax.swing.JFrame {
         lblHeaderTitle.setForeground(new java.awt.Color(0, 51, 204));
         lblHeaderTitle.setText("Bookings & Tickets");
 
-        lblHeaderSub.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblHeaderSub.setForeground(new java.awt.Color(51, 51, 51));
-        lblHeaderSub.setText("Andro's booking classes - ticket types, bookings, tickets, group invitations, waiting list");
+        lblHeaderSub.setText("Booking classes - ticket types, bookings, tickets, group invitations, waiting list");
 
         javax.swing.GroupLayout pnlHeaderLayout = new javax.swing.GroupLayout(pnlHeader);
         pnlHeader.setLayout(pnlHeaderLayout);
         pnlHeaderLayout.setHorizontalGroup(
             pnlHeaderLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(pnlHeaderLayout.createSequentialGroup()
-                    .addGap(30, 30, 30)
-                    .addGroup(pnlHeaderLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                        .addComponent(lblHeaderTitle)
-                        .addComponent(lblHeaderSub, javax.swing.GroupLayout.PREFERRED_SIZE, 600, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGap(0, 0, Short.MAX_VALUE))
+            .addGroup(pnlHeaderLayout.createSequentialGroup()
+                .addGap(30, 30, 30)
+                .addGroup(pnlHeaderLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lblHeaderTitle)
+                    .addComponent(lblHeaderSub, javax.swing.GroupLayout.PREFERRED_SIZE, 600, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(0, 0, Short.MAX_VALUE))
         );
         pnlHeaderLayout.setVerticalGroup(
             pnlHeaderLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(pnlHeaderLayout.createSequentialGroup()
-                    .addGap(14, 14, 14)
-                    .addComponent(lblHeaderTitle)
-                    .addGap(4, 4, 4)
-                    .addComponent(lblHeaderSub)
-                    .addGap(14, 14, 14))
+            .addGroup(pnlHeaderLayout.createSequentialGroup()
+                .addGap(14, 14, 14)
+                .addComponent(lblHeaderTitle)
+                .addGap(4, 4, 4)
+                .addComponent(lblHeaderSub)
+                .addGap(14, 14, 14))
         );
 
         lblBookTitle.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
         lblBookTitle.setForeground(new java.awt.Color(204, 0, 153));
         lblBookTitle.setText("Book Tickets");
 
-        lblBook1.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblBook1.setText("Attendee ID:");
 
-
-        lblBook2.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblBook2.setText("Event ID:");
 
-
-        lblBook3.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblBook3.setText("Ticket type ID:");
 
-
-        lblBook4.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblBook4.setText("Quantity:");
 
-
-        lblBook5.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblBook5.setText("Booking ID:");
 
-
-        lblBook6.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblBook6.setText("Invitee email:");
 
         txtEmail.setToolTipText("e.g. friend@example.com");
@@ -156,91 +144,82 @@ public class BookingGUI extends javax.swing.JFrame {
         pnlBook.setLayout(pnlBookLayout);
         pnlBookLayout.setHorizontalGroup(
             pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(pnlBookLayout.createSequentialGroup()
-                    .addGap(20, 20, 20)
-                    .addComponent(lblBookTitle)
-                    .addGap(0, 0, Short.MAX_VALUE))
-                .addGroup(pnlBookLayout.createSequentialGroup()
-                    .addGap(20, 20, 20)
-                    .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                        .addComponent(lblBook1, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblBook2, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblBook3, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblBook4, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblBook5, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblBook6, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGap(15, 15, 15)
-                    .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                        .addComponent(txtAttendeeId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtEventId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtTicketTypeId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtQuantity, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtBookingId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtEmail, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGap(20, 20, 20)
-                    .addGap(0, 0, Short.MAX_VALUE))
+            .addGroup(pnlBookLayout.createSequentialGroup()
+                .addGap(20, 20, 20)
+                .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlBookLayout.createSequentialGroup()
+                        .addComponent(lblBookTitle)
+                        .addGap(0, 0, Short.MAX_VALUE))
+                    .addGroup(pnlBookLayout.createSequentialGroup()
+                        .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(lblBook1, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblBook2, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblBook3, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblBook4, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblBook5, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblBook6, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(15, 15, 15)
+                        .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(txtAttendeeId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtEventId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtTicketTypeId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtQuantity, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtBookingId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtEmail, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))))
         );
         pnlBookLayout.setVerticalGroup(
             pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(pnlBookLayout.createSequentialGroup()
-                    .addGap(12, 12, 12)
-                    .addComponent(lblBookTitle)
-                    .addGap(14, 14, 14)
-                    .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblBook1)
-                        .addComponent(txtAttendeeId))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblBook2)
-                        .addComponent(txtEventId))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblBook3)
-                        .addComponent(txtTicketTypeId))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblBook4)
-                        .addComponent(txtQuantity))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblBook5)
-                        .addComponent(txtBookingId))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblBook6)
-                        .addComponent(txtEmail))
-                    .addGap(10, 10, 10)
-                    .addGap(0, 0, Short.MAX_VALUE))
+            .addGroup(pnlBookLayout.createSequentialGroup()
+                .addGap(12, 12, 12)
+                .addComponent(lblBookTitle)
+                .addGap(14, 14, 14)
+                .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblBook1)
+                    .addComponent(txtAttendeeId, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblBook2)
+                    .addComponent(txtEventId, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblBook3)
+                    .addComponent(txtTicketTypeId, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblBook4)
+                    .addComponent(txtQuantity, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblBook5)
+                    .addComponent(txtBookingId, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlBookLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblBook6)
+                    .addComponent(txtEmail, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         lblSetupTitle.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
         lblSetupTitle.setForeground(new java.awt.Color(255, 51, 51));
         lblSetupTitle.setText("Ticket Types & Offers");
 
-        lblSetup1.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblSetup1.setText("Type name:");
 
         txtTypeName.setToolTipText("e.g. VIP or Standard");
 
-        lblSetup2.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblSetup2.setText("Price:");
 
         txtPrice.setToolTipText("e.g. 250");
 
-        lblSetup3.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblSetup3.setText("Capacity:");
 
         txtCapacity.setToolTipText("number of tickets of this type");
 
-        lblSetup4.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblSetup4.setText("Offer ID:");
 
-
-        lblSetup5.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblSetup5.setText("Invitation ID:");
 
-
-        lblSetup6.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         lblSetup6.setText("Available now:");
 
         txtAvailable.setEditable(false);
@@ -249,61 +228,60 @@ public class BookingGUI extends javax.swing.JFrame {
         pnlSetup.setLayout(pnlSetupLayout);
         pnlSetupLayout.setHorizontalGroup(
             pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(pnlSetupLayout.createSequentialGroup()
-                    .addGap(20, 20, 20)
-                    .addComponent(lblSetupTitle)
-                    .addGap(0, 0, Short.MAX_VALUE))
-                .addGroup(pnlSetupLayout.createSequentialGroup()
-                    .addGap(20, 20, 20)
-                    .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                        .addComponent(lblSetup1, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblSetup2, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblSetup3, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblSetup4, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblSetup5, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(lblSetup6, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGap(15, 15, 15)
-                    .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                        .addComponent(txtTypeName, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtPrice, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtCapacity, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtOfferId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtInvitationId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(txtAvailable, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGap(20, 20, 20)
-                    .addGap(0, 0, Short.MAX_VALUE))
+            .addGroup(pnlSetupLayout.createSequentialGroup()
+                .addGap(20, 20, 20)
+                .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlSetupLayout.createSequentialGroup()
+                        .addComponent(lblSetupTitle)
+                        .addGap(0, 0, Short.MAX_VALUE))
+                    .addGroup(pnlSetupLayout.createSequentialGroup()
+                        .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(lblSetup1, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblSetup2, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblSetup3, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblSetup4, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblSetup5, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblSetup6, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(15, 15, 15)
+                        .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(txtTypeName, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtPrice, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtCapacity, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtOfferId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtInvitationId, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtAvailable, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))))
         );
         pnlSetupLayout.setVerticalGroup(
             pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(pnlSetupLayout.createSequentialGroup()
-                    .addGap(12, 12, 12)
-                    .addComponent(lblSetupTitle)
-                    .addGap(14, 14, 14)
-                    .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblSetup1)
-                        .addComponent(txtTypeName))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblSetup2)
-                        .addComponent(txtPrice))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblSetup3)
-                        .addComponent(txtCapacity))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblSetup4)
-                        .addComponent(txtOfferId))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblSetup5)
-                        .addComponent(txtInvitationId))
-                    .addGap(10, 10, 10)
-                    .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(lblSetup6)
-                        .addComponent(txtAvailable))
-                    .addGap(10, 10, 10)
-                    .addGap(0, 0, Short.MAX_VALUE))
+            .addGroup(pnlSetupLayout.createSequentialGroup()
+                .addGap(12, 12, 12)
+                .addComponent(lblSetupTitle)
+                .addGap(14, 14, 14)
+                .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblSetup1)
+                    .addComponent(txtTypeName, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblSetup2)
+                    .addComponent(txtPrice, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblSetup3)
+                    .addComponent(txtCapacity, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblSetup4)
+                    .addComponent(txtOfferId, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblSetup5)
+                    .addComponent(txtInvitationId, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addGroup(pnlSetupLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblSetup6)
+                    .addComponent(txtAvailable, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         txtOutput.setEditable(false);
@@ -476,93 +454,88 @@ public class BookingGUI extends javax.swing.JFrame {
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addComponent(pnlHeader, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addGroup(layout.createSequentialGroup()
-                    .addGap(10, 10, 10)
-                    .addComponent(pnlBook)
-                    .addGap(10, 10, 10)
-                    .addComponent(pnlSetup)
-                    .addGap(10, 10, 10)
-                    .addGap(0, 0, Short.MAX_VALUE))
-                .addGroup(layout.createSequentialGroup()
-                    .addGap(10, 10, 10)
-                    .addComponent(scrOutput, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addGap(10, 10, 10))
-                .addGroup(layout.createSequentialGroup()
-                    .addGap(20, 20, 20)
-                    .addComponent(btnAddType)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnShowTypes)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnBook)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnGroupBook)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnConfirm)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnIssue)
-                    .addGap(20, 20, 20)
-                    .addGap(0, 0, Short.MAX_VALUE))
-                .addGroup(layout.createSequentialGroup()
-                    .addGap(20, 20, 20)
-                    .addComponent(btnCancel)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnMyBookings)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnInvite)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnAcceptInvite)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnJoinWaiting)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnShowOffers)
-                    .addGap(20, 20, 20)
-                    .addGap(0, 0, Short.MAX_VALUE))
-                .addGroup(layout.createSequentialGroup()
-                    .addGap(20, 20, 20)
-                    .addComponent(btnAcceptOffer)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnDeclineOffer)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnClear)
-                    .addGap(12, 12, 12)
-                    .addComponent(btnBack)
-                    .addGap(20, 20, 20)
-                    .addGap(0, 0, Short.MAX_VALUE))
+            .addComponent(pnlHeader, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addGap(10, 10, 10)
+                .addComponent(scrOutput)
+                .addGap(10, 10, 10))
+            .addGroup(layout.createSequentialGroup()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(10, 10, 10)
+                        .addComponent(pnlBook, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(10, 10, 10)
+                        .addComponent(pnlSetup, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(20, 20, 20)
+                        .addComponent(btnAddType)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnShowTypes)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnBook)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnGroupBook)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnConfirm)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnIssue))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(20, 20, 20)
+                        .addComponent(btnCancel)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnMyBookings)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnInvite)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnAcceptInvite)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnJoinWaiting)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnShowOffers))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(20, 20, 20)
+                        .addComponent(btnAcceptOffer)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnDeclineOffer)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnClear)
+                        .addGap(12, 12, 12)
+                        .addComponent(btnBack)))
+                .addGap(10, 20, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(layout.createSequentialGroup()
-                    .addComponent(pnlHeader)
-                    .addGap(10, 10, 10)
-                    .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                        .addComponent(pnlBook)
-                        .addComponent(pnlSetup))
-                    .addGap(10, 10, 10)
-                    .addComponent(scrOutput, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGap(12, 12, 12)
-                    .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(btnAddType)
-                        .addComponent(btnShowTypes)
-                        .addComponent(btnBook)
-                        .addComponent(btnGroupBook)
-                        .addComponent(btnConfirm)
-                        .addComponent(btnIssue))
-                    .addGap(8, 8, 8)
-                    .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(btnCancel)
-                        .addComponent(btnMyBookings)
-                        .addComponent(btnInvite)
-                        .addComponent(btnAcceptInvite)
-                        .addComponent(btnJoinWaiting)
-                        .addComponent(btnShowOffers))
-                    .addGap(8, 8, 8)
-                    .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(btnAcceptOffer)
-                        .addComponent(btnDeclineOffer)
-                        .addComponent(btnClear)
-                        .addComponent(btnBack))
-                    .addGap(14, 14, 14))
+            .addGroup(layout.createSequentialGroup()
+                .addComponent(pnlHeader, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(10, 10, 10)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(pnlBook, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(pnlSetup, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(10, 10, 10)
+                .addComponent(scrOutput, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(12, 12, 12)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnAddType)
+                    .addComponent(btnShowTypes)
+                    .addComponent(btnBook)
+                    .addComponent(btnGroupBook)
+                    .addComponent(btnConfirm)
+                    .addComponent(btnIssue))
+                .addGap(8, 8, 8)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnCancel)
+                    .addComponent(btnMyBookings)
+                    .addComponent(btnInvite)
+                    .addComponent(btnAcceptInvite)
+                    .addComponent(btnJoinWaiting)
+                    .addComponent(btnShowOffers))
+                .addGap(8, 8, 8)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnAcceptOffer)
+                    .addComponent(btnDeclineOffer)
+                    .addComponent(btnClear)
+                    .addComponent(btnBack))
+                .addGap(14, 14, 14))
         );
 
         pack();

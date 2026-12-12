@@ -27,60 +27,57 @@
           <Component id="pnlHeader" alignment="0" max="32767" attributes="0"/>
           <Group type="102" alignment="0" attributes="0">
               <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
-              <Component id="pnlBook" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
-              <Component id="pnlSetup" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
-              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-          </Group>
-          <Group type="102" alignment="0" attributes="0">
-              <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
               <Component id="scrOutput" max="32767" attributes="0"/>
               <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
           </Group>
-          <Group type="102" alignment="0" attributes="0">
-              <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-              <Component id="btnAddType" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnShowTypes" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnBook" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnGroupBook" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnConfirm" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnIssue" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-          </Group>
-          <Group type="102" alignment="0" attributes="0">
-              <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-              <Component id="btnCancel" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnMyBookings" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnInvite" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnAcceptInvite" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnJoinWaiting" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnShowOffers" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-          </Group>
-          <Group type="102" alignment="0" attributes="0">
-              <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-              <Component id="btnAcceptOffer" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnDeclineOffer" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnClear" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
-              <Component id="btnBack" min="-2" max="-2" attributes="0"/>
-              <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+          <Group type="102" attributes="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
+                      <Component id="pnlBook" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
+                      <Component id="pnlSetup" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+                      <Component id="btnAddType" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnShowTypes" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnBook" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnGroupBook" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnConfirm" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnIssue" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+                      <Component id="btnCancel" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnMyBookings" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnInvite" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnAcceptInvite" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnJoinWaiting" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnShowOffers" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+                      <Component id="btnAcceptOffer" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnDeclineOffer" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnClear" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                      <Component id="btnBack" min="-2" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+              <EmptySpace min="10" pref="20" max="32767" attributes="0"/>
           </Group>
       </Group>
     </DimensionLayout>
@@ -172,13 +169,10 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblHeaderSub">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
               <Color blue="33" green="33" red="33" type="rgb"/>
             </Property>
-            <Property name="text" type="java.lang.String" value="Andro's booking classes - ticket types, bookings, tickets, group invitations, waiting list"/>
+            <Property name="text" type="java.lang.String" value="Booking classes - ticket types, bookings, tickets, group invitations, waiting list"/>
           </Properties>
         </Component>
       </SubComponents>
@@ -188,32 +182,34 @@
       <Layout>
         <DimensionLayout dim="0">
           <Group type="103" groupAlignment="0" attributes="0">
-              <Group type="102" alignment="0" attributes="0">
-                  <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-                  <Component id="lblBookTitle" min="-2" max="-2" attributes="0"/>
-                  <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-              </Group>
-              <Group type="102" alignment="0" attributes="0">
-                  <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+              <Group type="102" attributes="0">
+                  <EmptySpace min="20" pref="20" max="-2" attributes="0"/>
                   <Group type="103" groupAlignment="0" attributes="0">
-                      <Component id="lblBook1" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblBook2" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblBook3" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblBook4" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblBook5" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblBook6" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                      <Group type="102" alignment="0" attributes="0">
+                          <Component id="lblBookTitle" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                      </Group>
+                      <Group type="102" alignment="0" attributes="0">
+                          <Group type="103" groupAlignment="0" attributes="0">
+                              <Component id="lblBook1" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblBook2" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblBook3" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblBook4" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblBook5" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblBook6" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                          </Group>
+                          <EmptySpace min="-2" pref="15" max="-2" attributes="0"/>
+                          <Group type="103" groupAlignment="0" attributes="0">
+                              <Component id="txtAttendeeId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtEventId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtTicketTypeId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtQuantity" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtBookingId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtEmail" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                          </Group>
+                          <EmptySpace min="20" max="32767" attributes="0"/>
+                      </Group>
                   </Group>
-                  <EmptySpace min="-2" pref="15" max="-2" attributes="0"/>
-                  <Group type="103" groupAlignment="0" attributes="0">
-                      <Component id="txtAttendeeId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtEventId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtTicketTypeId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtQuantity" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtBookingId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtEmail" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                  </Group>
-                  <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-                  <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
               </Group>
           </Group>
         </DimensionLayout>
@@ -252,8 +248,7 @@
                       <Component id="lblBook6" alignment="3" min="-2" max="-2" attributes="0"/>
                       <Component id="txtEmail" alignment="3" min="-2" max="-2" attributes="0"/>
                   </Group>
-                  <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
-                  <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                  <EmptySpace min="10" max="32767" attributes="0"/>
               </Group>
           </Group>
         </DimensionLayout>
@@ -272,9 +267,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblBook1">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Attendee ID:"/>
           </Properties>
         </Component>
@@ -282,9 +274,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblBook2">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Event ID:"/>
           </Properties>
         </Component>
@@ -292,9 +281,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblBook3">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Ticket type ID:"/>
           </Properties>
         </Component>
@@ -302,9 +288,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblBook4">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Quantity:"/>
           </Properties>
         </Component>
@@ -312,9 +295,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblBook5">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Booking ID:"/>
           </Properties>
         </Component>
@@ -322,9 +302,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblBook6">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Invitee email:"/>
           </Properties>
         </Component>
@@ -340,32 +317,34 @@
       <Layout>
         <DimensionLayout dim="0">
           <Group type="103" groupAlignment="0" attributes="0">
-              <Group type="102" alignment="0" attributes="0">
-                  <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-                  <Component id="lblSetupTitle" min="-2" max="-2" attributes="0"/>
-                  <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
-              </Group>
-              <Group type="102" alignment="0" attributes="0">
-                  <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+              <Group type="102" attributes="0">
+                  <EmptySpace min="20" pref="20" max="-2" attributes="0"/>
                   <Group type="103" groupAlignment="0" attributes="0">
-                      <Component id="lblSetup1" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblSetup2" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblSetup3" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblSetup4" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblSetup5" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
-                      <Component id="lblSetup6" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                      <Group type="102" alignment="0" attributes="0">
+                          <Component id="lblSetupTitle" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                      </Group>
+                      <Group type="102" alignment="0" attributes="0">
+                          <Group type="103" groupAlignment="0" attributes="0">
+                              <Component id="lblSetup1" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblSetup2" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblSetup3" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblSetup4" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblSetup5" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                              <Component id="lblSetup6" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
+                          </Group>
+                          <EmptySpace min="-2" pref="15" max="-2" attributes="0"/>
+                          <Group type="103" groupAlignment="0" attributes="0">
+                              <Component id="txtTypeName" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtPrice" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtCapacity" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtOfferId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtInvitationId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                              <Component id="txtAvailable" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
+                          </Group>
+                          <EmptySpace min="20" max="32767" attributes="0"/>
+                      </Group>
                   </Group>
-                  <EmptySpace min="-2" pref="15" max="-2" attributes="0"/>
-                  <Group type="103" groupAlignment="0" attributes="0">
-                      <Component id="txtTypeName" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtPrice" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtCapacity" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtOfferId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtInvitationId" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                      <Component id="txtAvailable" alignment="0" min="-2" pref="190" max="-2" attributes="0"/>
-                  </Group>
-                  <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
-                  <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
               </Group>
           </Group>
         </DimensionLayout>
@@ -404,8 +383,7 @@
                       <Component id="lblSetup6" alignment="3" min="-2" max="-2" attributes="0"/>
                       <Component id="txtAvailable" alignment="3" min="-2" max="-2" attributes="0"/>
                   </Group>
-                  <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
-                  <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                  <EmptySpace min="10" max="32767" attributes="0"/>
               </Group>
           </Group>
         </DimensionLayout>
@@ -424,9 +402,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblSetup1">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Type name:"/>
           </Properties>
         </Component>
@@ -437,9 +412,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblSetup2">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Price:"/>
           </Properties>
         </Component>
@@ -450,9 +422,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblSetup3">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Capacity:"/>
           </Properties>
         </Component>
@@ -463,9 +432,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblSetup4">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Offer ID:"/>
           </Properties>
         </Component>
@@ -473,9 +439,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblSetup5">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Invitation ID:"/>
           </Properties>
         </Component>
@@ -483,9 +446,6 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblSetup6">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="text" type="java.lang.String" value="Available now:"/>
           </Properties>
         </Component>
@@ -594,7 +554,7 @@
         <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
           <Color blue="f2" green="f2" red="f2" type="rgb"/>
         </Property>
-        <Property name="text" type="java.lang.String" value="Confirm (Test Payment)"/>
+        <Property name="text" type="java.lang.String" value="Pay"/>
       </Properties>
       <Events>
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnConfirmActionPerformed"/>

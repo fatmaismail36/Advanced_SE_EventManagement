@@ -3,33 +3,13 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/util/KeyValuePair.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/analytics/AuditLogService.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/event/EventSubject.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/auth/UserAccountManager.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/db/SyncedRepository.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/db/SyncService.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/db/DatabaseConfig.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/db/DatabaseManager.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/db/AuditLogRepository.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/db/UserRepository.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/db/DatabaseInitializer.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/auth/RolePermissionManager.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/db/RolePermissionRepository.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/EventMangementSystem.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/auth/AuthorizationService.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/checkin/SuspiciousScanHandler.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/checkin/RejectedScanHandler.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/checkin/DuplicateScanHandler.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/checkin/HighFrequencyScanHandler.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/checkin/SuspiciousActivityDetector.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/analytics/SystemHealthMonitor.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/rmi/RemoteServiceLocator.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/rmi/EventManagementServer.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/rmi/interfaces/RemoteAuthenticationService.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/rmi/interfaces/RemoteHealthService.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/src/eventmangementsystem/gui/EventOperationsMenu.java</file>
-            <file>file:/C:/Users/DELL/Desktop/Event-Management-System-/EventMangementSystem/test/eventmangementsystem/tests/AuthorizationJUnitTest.java</file>
+            <file>file:/C:/Users/fatma/OneDrive/Desktop/Advanced_SE_EventManagement/EventMangementSystem/src/eventmangementsystem/rmi/EventManagementServer.java</file>
+            <file>file:/C:/Users/fatma/OneDrive/Desktop/Advanced_SE_EventManagement/EventMangementSystem/src/eventmangementsystem/db/DatabaseConfig.java</file>
+            <file>file:/C:/Users/fatma/OneDrive/Desktop/Advanced_SE_EventManagement/EventMangementSystem/src/eventmangementsystem/gui/AdminDashboardPanel.java</file>
+            <file>file:/C:/Users/fatma/OneDrive/Desktop/Advanced_SE_EventManagement/EventMangementSystem/src/eventmangementsystem/gui/BookingUi.java</file>
+            <file>file:/C:/Users/fatma/OneDrive/Desktop/Advanced_SE_EventManagement/EventMangementSystem/src/eventmangementsystem/gui/BookingGUI.java</file>
+            <file>file:/C:/Users/fatma/OneDrive/Desktop/Advanced_SE_EventManagement/EventMangementSystem/src/eventmangementsystem/gui/BookingHistoryPanel.java</file>
+            <file>file:/C:/Users/fatma/OneDrive/Desktop/Advanced_SE_EventManagement/EventMangementSystem/src/eventmangementsystem/gui/BookingApp.java</file>
         </group>
     </open-files>
 </project-private>
