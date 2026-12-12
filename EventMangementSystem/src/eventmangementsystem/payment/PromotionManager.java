@@ -92,7 +92,10 @@ public class PromotionManager {
         // Order: rule -> usage counter -> code. The code mapping is written LAST, so a code can never
         // point to a missing rule; a rule without its code is unreachable and is removed on failure.
         try {
-            rules().insertOne(toDocument(newRule).append("createdAt", now()));
+            String name = valueOf(rule, "promotionName");
+            rules().insertOne(toDocument(newRule)
+                    .append("promotionName", blank(name) ? newRule.getPromotionCode() : name.trim())
+                    .append("createdAt", now()));
         } catch (MongoWriteException e) {
             if (isDuplicateKey(e)) {   // unique index on promotionCode (setup script)
                 throw new IllegalArgumentException("Promotion code " + newRule.getPromotionCode() + " already exists");
@@ -125,7 +128,10 @@ public class PromotionManager {
         if (rule == null || !rule.updateRule(changes)) {
             return false;
         }
-        rules().replaceOne(Filters.eq("_id", rule.getRuleId()), toDocument(rule), new ReplaceOptions());
+        // $set (not replace) keeps promotionName and createdAt, which PromotionRule does not hold
+        Document fields = toDocument(rule);
+        fields.remove("_id");
+        rules().updateOne(Filters.eq("_id", rule.getRuleId()), new Document("$set", fields));
         usage().updateOne(Filters.eq("_id", rule.getRuleId()), Updates.set("usageLimit", rule.getUsageLimit()));
         cacheRule(rule);
         return true;
@@ -352,12 +358,29 @@ public class PromotionManager {
         return rule;
     }
 
-    private static Document toDocument(PromotionRule r) {
+    /** Readable name of the Strategy-pattern discount for a promotion type. */
+    static String strategyLabel(String type) {
+        if (PromotionRule.TYPE_EARLY_BIRD.equals(type)) {
+            return "Early Bird";
+        }
+        if (PromotionRule.TYPE_GROUP.equals(type)) {
+            return "Group Discount";
+        }
+        if (PromotionRule.TYPE_VOUCHER.equals(type)) {
+            return "Voucher";
+        }
+        return type;
+    }
+
+    private Document toDocument(PromotionRule r) {
+        DiscountStrategy strategy = selectDiscountStrategy(r.getPromotionType());
         return new Document("_id", r.getRuleId())
                 .append("ruleId", r.getRuleId())
                 .append("eventId", r.getEventId())
                 .append("promotionCode", r.getPromotionCode())
                 .append("promotionType", r.getPromotionType())
+                .append("discountStrategy", strategyLabel(r.getPromotionType()))
+                .append("strategyClass", strategy == null ? null : strategy.getClass().getSimpleName())
                 .append("discountValue", (double) r.getDiscountValue())
                 .append("discountUnit", r.getDiscountUnit())
                 .append("validFrom", r.getValidFrom())

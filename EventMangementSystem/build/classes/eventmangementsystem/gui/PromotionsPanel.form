@@ -520,7 +520,7 @@
             <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
               <Color blue="4a" green="34" red="26" type="rgb"/>
             </Property>
-            <Property name="toolTipText" type="java.lang.String" value="Not stored: PromotionRule has no name, so the code identifies the promotion"/>
+            <Property name="toolTipText" type="java.lang.String" value="Saved with the rule; left empty, the promotion code is used as the name"/>
             <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
               <Border info="org.netbeans.modules.form.compat2.border.CompoundBorderInfo">
                 <CompoundBorder>

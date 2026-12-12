@@ -153,7 +153,7 @@ public class CheckoutPanel extends javax.swing.JPanel implements EventifyScreen 
                 txtBookingDate.setText("-");
                 EventifyTheme.setRows(tblTicketItems, List.of());
                 EventifyTheme.showEmptyText(tblTicketItems, "Booking details unavailable.");
-                lblBookingSource.setText("Booking details unavailable: pending integration with BookingManager (Andro).");
+                lblBookingSource.setText("Booking not loaded: check the Booking ID and that you are signed in as the attendee who made it.");
                 log(((String) result[1]).split("\n")[0]);
             }
             lblPaymentStatusValue.setToolTipText("Checkout status: " + checkoutStatus);

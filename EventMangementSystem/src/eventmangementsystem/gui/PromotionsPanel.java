@@ -68,7 +68,7 @@ public class PromotionsPanel extends javax.swing.JPanel implements EventifyScree
             }
         });
         tblPromotions.getSelectionModel().addListSelectionListener(e -> updateButtons());
-        txtPromoName.setEditable(false);   // PromotionRule has no name field, so a name would be lost
+        // Promotion Name is saved with the rule (promotion_rules.promotionName); empty = the code
         startNewPromotion();
         updateButtons();
     }
@@ -271,6 +271,7 @@ public class PromotionsPanel extends javax.swing.JPanel implements EventifyScree
         if (editingRuleId == null) {
             fields.add(0, new KeyValuePair<>("promotionType", type));
             fields.add(0, new KeyValuePair<>("promotionCode", code));
+            fields.add(new KeyValuePair<>("promotionName", txtPromoName.getText().trim()));
             EventifyWorker.run(this, () -> backend.createPromotion(eventId, fields), ruleId -> {
                 JOptionPane.showMessageDialog(this, "Promotion created: " + ruleId,
                         "Promotions", JOptionPane.INFORMATION_MESSAGE);
@@ -681,7 +682,7 @@ public class PromotionsPanel extends javax.swing.JPanel implements EventifyScree
         txtPromoName.setColumns(20);
         txtPromoName.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
         txtPromoName.setForeground(new java.awt.Color(38, 52, 74));
-        txtPromoName.setToolTipText("Not stored: PromotionRule has no name, so the code identifies the promotion");
+        txtPromoName.setToolTipText("Saved with the rule; left empty, the promotion code is used as the name");
         txtPromoName.setBorder(javax.swing.BorderFactory.createCompoundBorder(new javax.swing.border.LineBorder(new java.awt.Color(213, 218, 227), 1, true), javax.swing.BorderFactory.createEmptyBorder(6, 8, 6, 8)));
         txtPromoName.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {

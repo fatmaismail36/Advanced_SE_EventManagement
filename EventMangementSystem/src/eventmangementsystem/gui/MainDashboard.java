@@ -178,7 +178,52 @@ public class MainDashboard extends javax.swing.JFrame implements EventifyNavigat
 
     // ------------------------------------------------------------------ navigation
 
+    /**
+     * Inside the signed-in MainFrame, Events, Bookings, Reports and Settings open the
+     * owning module's real screen (all of them talk to the RMI server, which stores in
+     * MongoDB). Run on its own, the placeholder panels are shown as before.
+     * Returns true when MainFrame took over the click.
+     */
+    private boolean openRealScreen(String key) {
+        if (!(javax.swing.SwingUtilities.getWindowAncestor(pnlContent) instanceof MainFrame main)) {
+            return false;
+        }
+        switch (key) {
+            case EVENTS:
+                main.openTeamScreen(NavigationManager.ORGANIZER_DASHBOARD, EventManagementGUI::new);
+                return true;
+            case BOOKINGS:
+                main.openTeamScreen(NavigationManager.ATTENDEE_DASHBOARD, BookingApp::new);
+                return true;
+            case REPORTS:
+                main.openTeamScreen(NavigationManager.ORGANIZER_DASHBOARD, EventReportGUI::new);
+                return true;
+            case SETTINGS:
+                main.openPage(NavigationManager.USERS);
+                return true;
+            default:
+                return false;
+        }
+    }
+
+    /** Top bar: the signed-in user instead of the design-time "Not signed in". */
+    private void showSignedInUser() {
+        SessionContext s = SessionContext.get();
+        if (!s.isAuthenticated()) {
+            return;
+        }
+        String name = s.getFullName() == null || s.getFullName().isBlank() ? s.getUserId() : s.getFullName().trim();
+        lblUserName.setText(name);
+        lblUserRole.setText(SessionContext.displayRole(s.getPrimaryRole()));
+        String[] parts = name.split("\\s+");
+        String initials = parts.length > 1
+                ? "" + parts[0].charAt(0) + parts[parts.length - 1].charAt(0)
+                : name.substring(0, Math.min(2, name.length()));
+        lblAvatar.setText(initials.toUpperCase());
+    }
+
     private void wireNavigation() {
+        showSignedInUser();
         KeyValuePair.put(navButtons, DASHBOARD, btnNavDashboard);
         KeyValuePair.put(navButtons, EVENTS, btnNavEvents);
         KeyValuePair.put(navButtons, BOOKINGS, btnNavBookings);
@@ -192,6 +237,9 @@ public class MainDashboard extends javax.swing.JFrame implements EventifyNavigat
             JButton button = entry.getValue();
             button.setCursor(java.awt.Cursor.getPredefinedCursor(java.awt.Cursor.HAND_CURSOR));
             button.addActionListener(e -> {
+                if (openRealScreen(entry.getKey())) {
+                    return;     // shown by MainFrame on the owning module's page
+                }
                 showScreen(entry.getKey());
                 EventifyScreen screen = KeyValuePair.valueOf(screens, entry.getKey());
                 if (screen != null) {
@@ -208,6 +256,13 @@ public class MainDashboard extends javax.swing.JFrame implements EventifyNavigat
         lblNotifications.addMouseListener(new MouseAdapter() {
             @Override
             public void mouseClicked(MouseEvent e) {
+                if (javax.swing.SwingUtilities.getWindowAncestor(pnlContent) instanceof MainFrame main) {
+                    // Rawan's NotificationService screen (real notifications from the server)
+                    main.openTeamScreen(SessionContext.get().hasPermission("MANAGE_EVENTS")
+                            ? NavigationManager.ORGANIZER_DASHBOARD : NavigationManager.ATTENDEE_DASHBOARD,
+                            NotificationGUI::new);
+                    return;
+                }
                 JOptionPane.showMessageDialog(MainDashboard.this,
                         "Notifications are unavailable: pending integration with NotificationService (Rawan).",
                         "Notifications", JOptionPane.INFORMATION_MESSAGE);
@@ -695,7 +750,7 @@ public class MainDashboard extends javax.swing.JFrame implements EventifyNavigat
         lblNotifications.setForeground(new java.awt.Color(233, 162, 59));
         lblNotifications.setText("Notifications");
         lblNotifications.setBorder(javax.swing.BorderFactory.createCompoundBorder(new javax.swing.border.LineBorder(new java.awt.Color(233, 162, 59), 1, true), javax.swing.BorderFactory.createEmptyBorder(5, 10, 5, 10)));
-        lblNotifications.setToolTipText("Pending integration with NotificationService (Rawan)");
+        lblNotifications.setToolTipText("Open notifications (NotificationService)");
         gridBagConstraints = new java.awt.GridBagConstraints();
         gridBagConstraints.gridx = 2;
         gridBagConstraints.gridy = 0;
