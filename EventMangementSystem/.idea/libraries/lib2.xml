@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="lib2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/lib/mongodb-driver-core-5.15.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/bson-5.15.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/gson-2.10.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/dist/lib/mongodb-driver-sync-5.15.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

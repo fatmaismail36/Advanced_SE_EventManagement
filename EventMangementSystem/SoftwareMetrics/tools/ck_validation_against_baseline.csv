@@ -1,0 +1,10 @@
+metric,identical_values,classes,percent,differences(class:ckjm_ext/recomputed)
+WMC,516,516,100.00,
+DIT,516,516,100.00,
+NOC,516,516,100.00,
+CBO,515,516,99.81,gui.EventifyBackend$Feature:13/12
+RFC,516,516,100.00,
+LCOM,516,516,100.00,
+Ca,516,516,100.00,
+Ce,515,516,99.81,gui.EventifyBackend$Feature:1/0
+NPM,516,516,100.00,

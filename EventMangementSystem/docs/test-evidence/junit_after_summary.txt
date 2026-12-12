@@ -1,0 +1,12 @@
+RESULT run=51 failed=0 ignored=0 assumptionSkipped=0 timeMs=2485
+  suite CheckInDocumentMapperJUnitTest: 3 tests
+  suite SimulatedPaymentGatewayJUnitTest: 5 tests
+  suite ArchitectureJUnitTest: 5 tests
+  suite AuditLogRepositoryIntegrationJUnitTest: 1 tests
+  suite AuthorizationJUnitTest: 4 tests
+  suite BookingPromotionJUnitTest: 6 tests
+  suite CheckInChainJUnitTest: 6 tests
+  suite EventObserverJUnitTest: 3 tests
+  suite RefactoringRegressionJUnitTest: 10 tests
+  suite SystemHealthJUnitTest: 3 tests
+  suite WaitingListStateJUnitTest: 5 tests

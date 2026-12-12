@@ -1,0 +1,49 @@
+- m_page: SuspiciousScanHandler - nextHandler is now private (only setNext links handlers) (1 row(s))
+- p6_page: SuspiciousScanHandler - nextHandler is now private (only setNext links handlers) (1 row(s))
+- m_page: EventManager - depends on event-owned interfaces instead of booking/staff managers (6 row(s))
+- p3_page: EventManager - depends on event-owned interfaces instead of booking/staff managers (6 row(s))
+- m_page: EventCatalog - depends on EventTicketInventory (2 row(s))
+- p3_page: EventCatalog - depends on EventTicketInventory (2 row(s))
+- m_page: NotificationService - depends on EventAttendeeDirectory (2 row(s))
+- p3_page: NotificationService - depends on EventAttendeeDirectory (2 row(s))
+- m_page: CancellationManager - refunds through RefundGateway (2 row(s))
+- p3_page: CancellationManager - refunds through RefundGateway (2 row(s))
+- m_page: PaymentProcessor - simulated-gateway members moved to SimulatedPaymentGateway (3 row(s))
+- p8_page: PaymentProcessor - simulated-gateway members moved to SimulatedPaymentGateway (3 row(s))
+- m_page: PaymentProcessor - added gateway attribute
+- p8_page: PaymentProcessor - added gateway attribute
+- m_page: PaymentProcessor - added RefundGateway operation
+- p8_page: PaymentProcessor - added RefundGateway operation
+- m_page: AuditLogService - added indexed look-up helper
+- p2_page: AuditLogService - added indexed look-up helper
+- p6_page: AuditLogService - added indexed look-up helper
+- p7_page: AuditLogService - added indexed look-up helper
+- impl_8: AuditLogRepository - added filtered, indexed query
+- impl_8: DatabaseInitializer - moved from db to auth (breaks the db <-> auth cycle)
+- impl_9: removed InProcessEndpoints (unused in-process test mode deleted) and its relationships
+- m_page: added «interface» EventTicketInventory, «interface» EventBookingCanceller, «interface» EventResourceReleaser, «interface» EventAttendeeDirectory in 2. Event Management and Catalogue
+- m_page: added «interface» RefundGateway in 3. Booking, Inventory and Waiting Lists
+- m_page: added SimulatedPaymentGateway in 4. Checkout, Payments and Promotions
+- m_page: added CheckInDocumentMapper, OfflineCheckInDevice in 6. Ticket Validation, Check-In and Security
+- m_page: added AuditLogExporter in 7. Analytics and Auditing
+- m_page: added RemoteServiceNames in 8. Remote Communication and Integration
+- m_page: dependency EventManager -> TicketInventoryManager now targets EventTicketInventory (Dependency Inversion)
+- m_page: dependency EventManager -> ResourceAllocator now targets EventResourceReleaser (Dependency Inversion)
+- m_page: dependency EventManager -> CancellationManager now targets EventBookingCanceller (Dependency Inversion)
+- m_page: dependency EventCatalog -> TicketInventoryManager now targets EventTicketInventory (Dependency Inversion)
+- m_page: dependency NotificationService -> BookingHistoryService now targets EventAttendeeDirectory (Dependency Inversion)
+- m_page: dependency CancellationManager -> PaymentProcessor now targets RefundGateway (Dependency Inversion)
+- m_page: added realize TicketInventoryManager -> EventTicketInventory
+- m_page: added realize CancellationManager -> EventBookingCanceller
+- m_page: added realize ResourceAllocator -> EventResourceReleaser
+- m_page: added realize BookingHistoryService -> EventAttendeeDirectory
+- m_page: added realize PaymentProcessor -> RefundGateway
+- m_page: added compose PaymentProcessor -> SimulatedPaymentGateway
+- m_page: added depend AuditLogService -> AuditLogExporter
+- m_page: added depend CheckInManager -> CheckInDocumentMapper
+- m_page: added compose OfflineCheckInDevice -> OfflineSyncManager
+- p3_page: added «interface» EventBookingCanceller, «interface» EventAttendeeDirectory
+- p3_page: dependency EventManager -> CancellationManager now targets EventBookingCanceller (Dependency Inversion)
+- p3_page: dependency NotificationService -> BookingHistoryService now targets EventAttendeeDirectory (Dependency Inversion)
+- p3_page: added realizations CancellationManager -> EventBookingCanceller, BookingHistoryService -> EventAttendeeDirectory
+- p8_page: added SimulatedPaymentGateway and composition from PaymentProcessor

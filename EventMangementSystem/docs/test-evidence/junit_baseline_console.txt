@@ -1,0 +1,7 @@
+JUnit version 4.13.2
+..................Booking side not connected: bookings of EVT-5300C62A were not cancelled.
+.........
+Time: 2.656
+
+OK (27 tests)
+

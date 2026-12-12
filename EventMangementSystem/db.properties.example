@@ -1,0 +1,9 @@
+# Copy this file to db.properties and fill in YOUR values.
+# db.properties is ignored by Git: never commit real credentials.
+#
+# local.uri  : the MongoDB on this computer (offline cache of the allowed collections)
+# shared.uri : the team's shared MongoDB (the server's authoritative database)
+# db.name    : database name
+local.uri=mongodb://localhost:27017
+shared.uri=mongodb+srv://<username>:<password>@<cluster-host>/?retryWrites=true&w=majority
+db.name=EventManagementDB

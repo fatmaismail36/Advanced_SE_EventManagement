@@ -1,0 +1,1611 @@
+JDepend 2.10 text report - AFTER refactoring (branch refactor/software-quality). Same command and scope as JDepend_Before.txt.
+
+
+--------------------------------------------------
+- Package: com.google.gson
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: com.google.gson.stream
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: com.mongodb
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: com.mongodb.client
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: com.mongodb.client.model
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: com.mongodb.client.model.changestream
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: com.mongodb.client.result
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: com.mongodb.connection
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: eventmangementsystem
+--------------------------------------------------
+
+Stats:
+    Total Classes: 1
+    Concrete Classes: 1
+    Abstract Classes: 0
+
+    Ca: 0
+    Ce: 2
+
+    A: 0
+    I: 1
+    D: 0
+
+Abstract Classes:
+
+Concrete Classes:
+    eventmangementsystem.EventMangementSystem
+
+Depends Upon:
+    eventmangementsystem.gui
+    java.lang
+
+Used By:
+    Not used by any packages.
+
+--------------------------------------------------
+- Package: eventmangementsystem.analytics
+--------------------------------------------------
+
+Stats:
+    Total Classes: 4
+    Concrete Classes: 4
+    Abstract Classes: 0
+
+    Ca: 1
+    Ce: 20
+
+    A: 0
+    I: 0.95
+    D: 0.05
+
+Abstract Classes:
+
+Concrete Classes:
+    eventmangementsystem.analytics.AttendanceDashboardService
+    eventmangementsystem.analytics.EventReportGenerator
+    eventmangementsystem.analytics.EventReportGenerator$ReportRecord
+    eventmangementsystem.analytics.SystemHealthMonitor
+
+Depends Upon:
+    com.google.gson
+    com.mongodb
+    eventmangementsystem.audit
+    eventmangementsystem.auth
+    eventmangementsystem.booking
+    eventmangementsystem.checkin
+    eventmangementsystem.db
+    eventmangementsystem.event
+    eventmangementsystem.model
+    eventmangementsystem.payment
+    eventmangementsystem.staff
+    eventmangementsystem.util
+    java.io
+    java.lang
+    java.lang.invoke
+    java.time
+    java.util
+    java.util.concurrent
+    java.util.function
+    java.util.stream
+
+Used By:
+    eventmangementsystem.rmi
+
+--------------------------------------------------
+- Package: eventmangementsystem.audit
+--------------------------------------------------
+
+Stats:
+    Total Classes: 2
+    Concrete Classes: 2
+    Abstract Classes: 0
+
+    Ca: 5
+    Ce: 8
+
+    A: 0
+    I: 0.62
+    D: 0.38
+
+Abstract Classes:
+
+Concrete Classes:
+    eventmangementsystem.audit.AuditLogExporter
+    eventmangementsystem.audit.AuditLogService
+
+Depends Upon:
+    com.google.gson
+    eventmangementsystem.db
+    eventmangementsystem.util
+    java.lang
+    java.lang.invoke
+    java.time
+    java.time.temporal
+    java.util
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.auth
+    eventmangementsystem.checkin
+    eventmangementsystem.payment
+    eventmangementsystem.rmi
+
+--------------------------------------------------
+- Package: eventmangementsystem.auth
+--------------------------------------------------
+
+Stats:
+    Total Classes: 5
+    Concrete Classes: 4
+    Abstract Classes: 1
+
+    Ca: 6
+    Ce: 15
+
+    A: 0.2
+    I: 0.71
+    D: 0.09
+
+Abstract Classes:
+    eventmangementsystem.auth.AuthorizationService$EventAccessChecker
+
+Concrete Classes:
+    eventmangementsystem.auth.AuthorizationService
+    eventmangementsystem.auth.DatabaseInitializer
+    eventmangementsystem.auth.RolePermissionManager
+    eventmangementsystem.auth.UserAccountManager
+
+Depends Upon:
+    eventmangementsystem.audit
+    eventmangementsystem.db
+    eventmangementsystem.model
+    eventmangementsystem.util
+    java.io
+    java.lang
+    java.lang.invoke
+    java.nio.charset
+    java.security
+    java.time
+    java.util
+    java.util.function
+    java.util.stream
+    javax.crypto
+    javax.crypto.spec
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.checkin
+    eventmangementsystem.event
+    eventmangementsystem.payment
+    eventmangementsystem.rmi
+    eventmangementsystem.staff
+
+--------------------------------------------------
+- Package: eventmangementsystem.booking
+--------------------------------------------------
+
+Stats:
+    Total Classes: 22
+    Concrete Classes: 20
+    Abstract Classes: 2
+
+    Ca: 5
+    Ce: 14
+
+    A: 0.09
+    I: 0.74
+    D: 0.17
+
+Abstract Classes:
+    eventmangementsystem.booking.OfferState
+    eventmangementsystem.booking.RefundGateway
+
+Concrete Classes:
+    eventmangementsystem.booking.AwaitingPaymentState
+    eventmangementsystem.booking.BookingHistoryService
+    eventmangementsystem.booking.BookingManager
+    eventmangementsystem.booking.BookingManager$BookingRecord
+    eventmangementsystem.booking.CancellationManager
+    eventmangementsystem.booking.CancellationManager$CancellationRecord
+    eventmangementsystem.booking.DeclinedState
+    eventmangementsystem.booking.ExpiredState
+    eventmangementsystem.booking.FulfilledState
+    eventmangementsystem.booking.OfferedState
+    eventmangementsystem.booking.SeatReservationManager
+    eventmangementsystem.booking.SeatReservationManager$SeatRecord
+    eventmangementsystem.booking.TicketInventoryManager
+    eventmangementsystem.booking.TicketInventoryManager$HoldRecord
+    eventmangementsystem.booking.TicketIssuer
+    eventmangementsystem.booking.WaitingListManager
+    eventmangementsystem.booking.WaitingListManager$ClosedRecord
+    eventmangementsystem.booking.WaitingListManager$OfferRecord
+    eventmangementsystem.booking.WaitingListManager$QueueRecord
+    eventmangementsystem.booking.WaitingListOffer
+
+Depends Upon:
+    eventmangementsystem.db
+    eventmangementsystem.event
+    eventmangementsystem.model
+    eventmangementsystem.util
+    java.io
+    java.lang
+    java.lang.invoke
+    java.nio.charset
+    java.security
+    java.time
+    java.util
+    java.util.function
+    javax.crypto
+    javax.crypto.spec
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.gui
+    eventmangementsystem.payment
+    eventmangementsystem.rmi
+    eventmangementsystem.staff
+
+--------------------------------------------------
+- Package: eventmangementsystem.checkin
+--------------------------------------------------
+
+Stats:
+    Total Classes: 24
+    Concrete Classes: 22
+    Abstract Classes: 2
+
+    Ca: 3
+    Ce: 29
+
+    A: 0.08
+    I: 0.91
+    D: 0.01
+
+Abstract Classes:
+    eventmangementsystem.checkin.SuspiciousScanHandler
+    eventmangementsystem.checkin.TicketCheckInProcess
+
+Concrete Classes:
+    eventmangementsystem.checkin.CheckInDocumentMapper
+    eventmangementsystem.checkin.CheckInManager
+    eventmangementsystem.checkin.CheckInManager$ReconciliationDecision
+    eventmangementsystem.checkin.DuplicateScanHandler
+    eventmangementsystem.checkin.HighFrequencyScanHandler
+    eventmangementsystem.checkin.IssuedCacheRegistry
+    eventmangementsystem.checkin.IssuedCacheRegistry$IssuedCache
+    eventmangementsystem.checkin.IssuedTicketDirectory
+    eventmangementsystem.checkin.IssuedTicketDirectory$BookingRecord
+    eventmangementsystem.checkin.IssuedTicketDirectory$IssuedTicket
+    eventmangementsystem.checkin.OfflineCheckInDevice
+    eventmangementsystem.checkin.OfflineCheckInProcess
+    eventmangementsystem.checkin.OfflineReconciliationProcess
+    eventmangementsystem.checkin.OfflineSyncManager
+    eventmangementsystem.checkin.OfflineSyncManager$LocalSnapshot
+    eventmangementsystem.checkin.OfflineSyncManager$PendingSnapshot
+    eventmangementsystem.checkin.OnlineCheckInProcess
+    eventmangementsystem.checkin.RejectedScanHandler
+    eventmangementsystem.checkin.SuspiciousActivityDetector
+    eventmangementsystem.checkin.TicketCheckInProcess$ScanIntegrityException
+    eventmangementsystem.checkin.TicketValidator
+    eventmangementsystem.checkin.ZonePermissionValidator
+
+Depends Upon:
+    com.google.gson
+    com.mongodb
+    com.mongodb.client
+    com.mongodb.client.model
+    com.mongodb.client.result
+    com.mongodb.connection
+    eventmangementsystem.audit
+    eventmangementsystem.auth
+    eventmangementsystem.db
+    eventmangementsystem.event
+    eventmangementsystem.model
+    eventmangementsystem.rmi.dto
+    eventmangementsystem.rmi.interfaces
+    eventmangementsystem.staff
+    eventmangementsystem.util
+    java.lang
+    java.lang.invoke
+    java.lang.reflect
+    java.lang.runtime
+    java.nio.charset
+    java.rmi
+    java.security
+    java.security.spec
+    java.time
+    java.time.format
+    java.util
+    java.util.concurrent
+    org.bson
+    org.bson.conversions
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.gui
+    eventmangementsystem.rmi
+
+--------------------------------------------------
+- Package: eventmangementsystem.db
+--------------------------------------------------
+
+Stats:
+    Total Classes: 8
+    Concrete Classes: 8
+    Abstract Classes: 0
+
+    Ca: 10
+    Ce: 19
+
+    A: 0
+    I: 0.66
+    D: 0.34
+
+Abstract Classes:
+
+Concrete Classes:
+    eventmangementsystem.db.AuditLogRepository
+    eventmangementsystem.db.DatabaseConfig
+    eventmangementsystem.db.DatabaseManager
+    eventmangementsystem.db.RolePermissionRepository
+    eventmangementsystem.db.SyncService
+    eventmangementsystem.db.SyncedRepository
+    eventmangementsystem.db.SyncedRepository$1
+    eventmangementsystem.db.UserRepository
+
+Depends Upon:
+    com.google.gson
+    com.google.gson.stream
+    com.mongodb
+    com.mongodb.client
+    com.mongodb.client.model
+    com.mongodb.client.model.changestream
+    com.mongodb.client.result
+    com.mongodb.connection
+    eventmangementsystem.model
+    eventmangementsystem.util
+    java.io
+    java.lang
+    java.lang.invoke
+    java.time
+    java.util
+    java.util.concurrent
+    java.util.function
+    org.bson
+    org.bson.conversions
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.audit
+    eventmangementsystem.auth
+    eventmangementsystem.booking
+    eventmangementsystem.checkin
+    eventmangementsystem.event
+    eventmangementsystem.gui
+    eventmangementsystem.payment
+    eventmangementsystem.rmi
+    eventmangementsystem.staff
+
+--------------------------------------------------
+- Package: eventmangementsystem.event
+--------------------------------------------------
+
+Stats:
+    Total Classes: 10
+    Concrete Classes: 4
+    Abstract Classes: 6
+
+    Ca: 8
+    Ce: 15
+
+    A: 0.6
+    I: 0.65
+    D: 0.25
+
+Abstract Classes:
+    eventmangementsystem.event.EventAttendeeDirectory
+    eventmangementsystem.event.EventBookingCanceller
+    eventmangementsystem.event.EventObserver
+    eventmangementsystem.event.EventResourceReleaser
+    eventmangementsystem.event.EventSubject
+    eventmangementsystem.event.EventTicketInventory
+
+Concrete Classes:
+    eventmangementsystem.event.EventCatalog
+    eventmangementsystem.event.EventManager
+    eventmangementsystem.event.NotificationService
+    eventmangementsystem.event.NotificationService$NotificationRecord
+
+Depends Upon:
+    com.mongodb
+    eventmangementsystem.auth
+    eventmangementsystem.db
+    eventmangementsystem.model
+    eventmangementsystem.util
+    java.io
+    java.lang
+    java.lang.invoke
+    java.nio.charset
+    java.time
+    java.time.format
+    java.time.temporal
+    java.util
+    java.util.concurrent
+    java.util.function
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.booking
+    eventmangementsystem.checkin
+    eventmangementsystem.gui
+    eventmangementsystem.payment
+    eventmangementsystem.rmi
+    eventmangementsystem.rmi.client
+    eventmangementsystem.staff
+
+--------------------------------------------------
+- Package: eventmangementsystem.gui
+--------------------------------------------------
+
+Stats:
+    Total Classes: 342
+    Concrete Classes: 335
+    Abstract Classes: 7
+
+    Ca: 1
+    Ce: 40
+
+    A: 0.02
+    I: 0.98
+    D: 0
+
+Abstract Classes:
+    eventmangementsystem.gui.EventOperationsContext$Lookup
+    eventmangementsystem.gui.EventifyBackends$Lookup
+    eventmangementsystem.gui.EventifyNavigator
+    eventmangementsystem.gui.EventifyScreen
+    eventmangementsystem.gui.EventifyWorker$Task
+    eventmangementsystem.gui.NavigationManager$Page
+    eventmangementsystem.gui.UITheme$LineIcon
+
+Concrete Classes:
+    eventmangementsystem.gui.AdminDashboardPanel
+    eventmangementsystem.gui.AdminDashboardPanel$1
+    eventmangementsystem.gui.AdminDashboardPanel$2
+    eventmangementsystem.gui.AdminDashboardPanel$3
+    eventmangementsystem.gui.AdminDashboardPanel$4
+    eventmangementsystem.gui.AdminDashboardPanel$5
+    eventmangementsystem.gui.AdminDashboardPanel$6
+    eventmangementsystem.gui.AdminDashboardPanel$Snapshot
+    eventmangementsystem.gui.AttendanceDashboardGUI
+    eventmangementsystem.gui.AttendanceDashboardGUI$1
+    eventmangementsystem.gui.AttendanceDashboardGUI$2
+    eventmangementsystem.gui.AttendanceDashboardGUI$3
+    eventmangementsystem.gui.AttendanceDashboardGUI$4
+    eventmangementsystem.gui.AttendanceDashboardGUI$5
+    eventmangementsystem.gui.AttendeeDashboardPanel
+    eventmangementsystem.gui.AttendeeDashboardPanel$1
+    eventmangementsystem.gui.AttendeeDashboardPanel$2
+    eventmangementsystem.gui.AttendeeDashboardPanel$3
+    eventmangementsystem.gui.AuditInvestigationPanel
+    eventmangementsystem.gui.AuditInvestigationPanel$1
+    eventmangementsystem.gui.AuditInvestigationPanel$10
+    eventmangementsystem.gui.AuditInvestigationPanel$11
+    eventmangementsystem.gui.AuditInvestigationPanel$12
+    eventmangementsystem.gui.AuditInvestigationPanel$2
+    eventmangementsystem.gui.AuditInvestigationPanel$3
+    eventmangementsystem.gui.AuditInvestigationPanel$4
+    eventmangementsystem.gui.AuditInvestigationPanel$5
+    eventmangementsystem.gui.AuditInvestigationPanel$6
+    eventmangementsystem.gui.AuditInvestigationPanel$7
+    eventmangementsystem.gui.AuditInvestigationPanel$8
+    eventmangementsystem.gui.AuditInvestigationPanel$9
+    eventmangementsystem.gui.AuthenticationPanel
+    eventmangementsystem.gui.AuthenticationPanel$1
+    eventmangementsystem.gui.AuthenticationPanel$2
+    eventmangementsystem.gui.AuthenticationPanel$3
+    eventmangementsystem.gui.AuthenticationPanel$4
+    eventmangementsystem.gui.AuthenticationPanel$5
+    eventmangementsystem.gui.BookingApp
+    eventmangementsystem.gui.BookingApp$1
+    eventmangementsystem.gui.BookingApp$2
+    eventmangementsystem.gui.BookingApp$3
+    eventmangementsystem.gui.BookingApp$4
+    eventmangementsystem.gui.BookingApp$5
+    eventmangementsystem.gui.BookingApp$6
+    eventmangementsystem.gui.BookingApp$7
+    eventmangementsystem.gui.BookingApp$8
+    eventmangementsystem.gui.BookingGUI
+    eventmangementsystem.gui.BookingGUI$1
+    eventmangementsystem.gui.BookingGUI$10
+    eventmangementsystem.gui.BookingGUI$11
+    eventmangementsystem.gui.BookingGUI$12
+    eventmangementsystem.gui.BookingGUI$13
+    eventmangementsystem.gui.BookingGUI$14
+    eventmangementsystem.gui.BookingGUI$15
+    eventmangementsystem.gui.BookingGUI$16
+    eventmangementsystem.gui.BookingGUI$2
+    eventmangementsystem.gui.BookingGUI$3
+    eventmangementsystem.gui.BookingGUI$4
+    eventmangementsystem.gui.BookingGUI$5
+    eventmangementsystem.gui.BookingGUI$6
+    eventmangementsystem.gui.BookingGUI$7
+    eventmangementsystem.gui.BookingGUI$8
+    eventmangementsystem.gui.BookingGUI$9
+    eventmangementsystem.gui.BookingHistoryPanel
+    eventmangementsystem.gui.BookingHistoryPanel$1
+    eventmangementsystem.gui.BookingHistoryPanel$2
+    eventmangementsystem.gui.BookingHistoryPanel$3
+    eventmangementsystem.gui.BookingHistoryPanel$4
+    eventmangementsystem.gui.BookingHistoryPanel$5
+    eventmangementsystem.gui.BookingHistoryPanel$6
+    eventmangementsystem.gui.BookingPayment
+    eventmangementsystem.gui.BookingUi
+    eventmangementsystem.gui.BookingUi$1
+    eventmangementsystem.gui.CheckInContext
+    eventmangementsystem.gui.CheckoutPanel
+    eventmangementsystem.gui.CheckoutPanel$1
+    eventmangementsystem.gui.CheckoutPanel$2
+    eventmangementsystem.gui.CheckoutPanel$3
+    eventmangementsystem.gui.CreateStaffAccountDialog
+    eventmangementsystem.gui.CreateStaffAccountDialog$1
+    eventmangementsystem.gui.CreateStaffAccountDialog$2
+    eventmangementsystem.gui.CreateStaffAccountDialog$3
+    eventmangementsystem.gui.DashboardPanel
+    eventmangementsystem.gui.DashboardPanel$1
+    eventmangementsystem.gui.DashboardPanel$2
+    eventmangementsystem.gui.DashboardPanel$3
+    eventmangementsystem.gui.DashboardPanel$Snapshot
+    eventmangementsystem.gui.EntranceStaffDashboardPanel
+    eventmangementsystem.gui.EntranceStaffDashboardPanel$1
+    eventmangementsystem.gui.EntranceStaffDashboardPanel$2
+    eventmangementsystem.gui.EntranceStaffDashboardPanel$3
+    eventmangementsystem.gui.EntranceStaffDashboardPanel$4
+    eventmangementsystem.gui.EntranceStaffDashboardPanel$5
+    eventmangementsystem.gui.EntranceStaffDashboardPanel$6
+    eventmangementsystem.gui.EntranceStaffDashboardPanel$7
+    eventmangementsystem.gui.EntranceStaffGUI
+    eventmangementsystem.gui.EntranceStaffGUI$1
+    eventmangementsystem.gui.EntranceStaffGUI$2
+    eventmangementsystem.gui.EntranceStaffGUI$3
+    eventmangementsystem.gui.EntranceStaffGUI$4
+    eventmangementsystem.gui.EntranceStaffGUI$5
+    eventmangementsystem.gui.EntranceStaffGUI$6
+    eventmangementsystem.gui.EntranceStaffGUI$7
+    eventmangementsystem.gui.EntranceStaffGUI$8
+    eventmangementsystem.gui.EventCatalogGUI
+    eventmangementsystem.gui.EventCatalogGUI$1
+    eventmangementsystem.gui.EventCatalogGUI$2
+    eventmangementsystem.gui.EventCatalogGUI$3
+    eventmangementsystem.gui.EventCatalogGUI$4
+    eventmangementsystem.gui.EventCatalogGUI$5
+    eventmangementsystem.gui.EventCatalogGUI$6
+    eventmangementsystem.gui.EventCatalogGUI$7
+    eventmangementsystem.gui.EventCatalogGUI$8
+    eventmangementsystem.gui.EventManagementGUI
+    eventmangementsystem.gui.EventManagementGUI$1
+    eventmangementsystem.gui.EventManagementGUI$10
+    eventmangementsystem.gui.EventManagementGUI$2
+    eventmangementsystem.gui.EventManagementGUI$3
+    eventmangementsystem.gui.EventManagementGUI$4
+    eventmangementsystem.gui.EventManagementGUI$5
+    eventmangementsystem.gui.EventManagementGUI$6
+    eventmangementsystem.gui.EventManagementGUI$7
+    eventmangementsystem.gui.EventManagementGUI$8
+    eventmangementsystem.gui.EventManagementGUI$9
+    eventmangementsystem.gui.EventOperationsContext
+    eventmangementsystem.gui.EventOperationsMenu
+    eventmangementsystem.gui.EventOperationsMenu$1
+    eventmangementsystem.gui.EventOperationsMenu$10
+    eventmangementsystem.gui.EventOperationsMenu$2
+    eventmangementsystem.gui.EventOperationsMenu$3
+    eventmangementsystem.gui.EventOperationsMenu$4
+    eventmangementsystem.gui.EventOperationsMenu$5
+    eventmangementsystem.gui.EventOperationsMenu$6
+    eventmangementsystem.gui.EventOperationsMenu$7
+    eventmangementsystem.gui.EventOperationsMenu$8
+    eventmangementsystem.gui.EventOperationsMenu$9
+    eventmangementsystem.gui.EventReportGUI
+    eventmangementsystem.gui.EventReportGUI$1
+    eventmangementsystem.gui.EventReportGUI$2
+    eventmangementsystem.gui.EventReportGUI$3
+    eventmangementsystem.gui.EventReportGUI$4
+    eventmangementsystem.gui.EventReportGUI$5
+    eventmangementsystem.gui.EventReportGUI$6
+    eventmangementsystem.gui.EventReportGUI$7
+    eventmangementsystem.gui.EventReportGUI$8
+    eventmangementsystem.gui.EventReportGUI$9
+    eventmangementsystem.gui.EventifyBackends
+    eventmangementsystem.gui.EventifyTheme
+    eventmangementsystem.gui.EventifyTheme$CellRenderer
+    eventmangementsystem.gui.EventifyTheme$HeaderRenderer
+    eventmangementsystem.gui.EventifyTheme$StatusRenderer
+    eventmangementsystem.gui.EventifyWindow
+    eventmangementsystem.gui.EventifyWorker
+    eventmangementsystem.gui.EventifyWorker$1
+    eventmangementsystem.gui.IntegrationPendingPanel
+    eventmangementsystem.gui.MainDashboard
+    eventmangementsystem.gui.MainDashboard$1
+    eventmangementsystem.gui.MainDashboard$2
+    eventmangementsystem.gui.MainDashboard$3
+    eventmangementsystem.gui.MainDashboard$ScreenHolder
+    eventmangementsystem.gui.MainFrame
+    eventmangementsystem.gui.MainFrame$1
+    eventmangementsystem.gui.MainFrame$10
+    eventmangementsystem.gui.MainFrame$2
+    eventmangementsystem.gui.MainFrame$3
+    eventmangementsystem.gui.MainFrame$4
+    eventmangementsystem.gui.MainFrame$5
+    eventmangementsystem.gui.MainFrame$6
+    eventmangementsystem.gui.MainFrame$7
+    eventmangementsystem.gui.MainFrame$8
+    eventmangementsystem.gui.MainFrame$9
+    eventmangementsystem.gui.MyTicketsPanel
+    eventmangementsystem.gui.MyTicketsPanel$1
+    eventmangementsystem.gui.MyTicketsPanel$2
+    eventmangementsystem.gui.MyTicketsPanel$3
+    eventmangementsystem.gui.MyTicketsPanel$4
+    eventmangementsystem.gui.NavigationManager
+    eventmangementsystem.gui.NotificationGUI
+    eventmangementsystem.gui.NotificationGUI$1
+    eventmangementsystem.gui.NotificationGUI$2
+    eventmangementsystem.gui.NotificationGUI$3
+    eventmangementsystem.gui.NotificationGUI$4
+    eventmangementsystem.gui.NotificationGUI$5
+    eventmangementsystem.gui.NotificationGUI$6
+    eventmangementsystem.gui.NotificationGUI$7
+    eventmangementsystem.gui.NotificationGUI$8
+    eventmangementsystem.gui.NotificationGUI$9
+    eventmangementsystem.gui.OfflineCheckInPanel
+    eventmangementsystem.gui.OfflineCheckInPanel$1
+    eventmangementsystem.gui.OfflineCheckInPanel$2
+    eventmangementsystem.gui.OfflineCheckInPanel$3
+    eventmangementsystem.gui.OfflineCheckInPanel$4
+    eventmangementsystem.gui.OfflineCheckInPanel$5
+    eventmangementsystem.gui.OfflineCheckInPanel$6
+    eventmangementsystem.gui.OfflineSynchronizationPanel
+    eventmangementsystem.gui.OfflineSynchronizationPanel$1
+    eventmangementsystem.gui.OfflineSynchronizationPanel$2
+    eventmangementsystem.gui.OfflineSynchronizationPanel$3
+    eventmangementsystem.gui.OfflineSynchronizationPanel$4
+    eventmangementsystem.gui.OfflineSynchronizationPanel$5
+    eventmangementsystem.gui.OfflineSynchronizationPanel$6
+    eventmangementsystem.gui.OnlineCheckInPanel
+    eventmangementsystem.gui.OnlineCheckInPanel$1
+    eventmangementsystem.gui.OnlineCheckInPanel$2
+    eventmangementsystem.gui.OnlineCheckInPanel$3
+    eventmangementsystem.gui.OnlineCheckInPanel$4
+    eventmangementsystem.gui.OnlineCheckInPanel$5
+    eventmangementsystem.gui.PasswordResetDialog
+    eventmangementsystem.gui.PasswordResetDialog$1
+    eventmangementsystem.gui.PasswordResetDialog$2
+    eventmangementsystem.gui.PasswordResetDialog$3
+    eventmangementsystem.gui.PasswordResetDialog$4
+    eventmangementsystem.gui.PaymentFlow
+    eventmangementsystem.gui.PaymentsPanel
+    eventmangementsystem.gui.PaymentsPanel$1
+    eventmangementsystem.gui.PaymentsPanel$2
+    eventmangementsystem.gui.PaymentsPanel$3
+    eventmangementsystem.gui.PromotionsPanel
+    eventmangementsystem.gui.PromotionsPanel$1
+    eventmangementsystem.gui.PromotionsPanel$2
+    eventmangementsystem.gui.PromotionsPanel$3
+    eventmangementsystem.gui.RefundsPanel
+    eventmangementsystem.gui.RefundsPanel$1
+    eventmangementsystem.gui.RefundsPanel$2
+    eventmangementsystem.gui.RegistrationDialog
+    eventmangementsystem.gui.RegistrationDialog$1
+    eventmangementsystem.gui.RegistrationDialog$2
+    eventmangementsystem.gui.RegistrationDialog$3
+    eventmangementsystem.gui.ResourceAllocationGUI
+    eventmangementsystem.gui.ResourceAllocationGUI$1
+    eventmangementsystem.gui.ResourceAllocationGUI$10
+    eventmangementsystem.gui.ResourceAllocationGUI$11
+    eventmangementsystem.gui.ResourceAllocationGUI$12
+    eventmangementsystem.gui.ResourceAllocationGUI$13
+    eventmangementsystem.gui.ResourceAllocationGUI$14
+    eventmangementsystem.gui.ResourceAllocationGUI$2
+    eventmangementsystem.gui.ResourceAllocationGUI$3
+    eventmangementsystem.gui.ResourceAllocationGUI$4
+    eventmangementsystem.gui.ResourceAllocationGUI$5
+    eventmangementsystem.gui.ResourceAllocationGUI$6
+    eventmangementsystem.gui.ResourceAllocationGUI$7
+    eventmangementsystem.gui.ResourceAllocationGUI$8
+    eventmangementsystem.gui.ResourceAllocationGUI$9
+    eventmangementsystem.gui.ScreenHost
+    eventmangementsystem.gui.SessionContext
+    eventmangementsystem.gui.StaffShiftGUI
+    eventmangementsystem.gui.StaffShiftGUI$1
+    eventmangementsystem.gui.StaffShiftGUI$10
+    eventmangementsystem.gui.StaffShiftGUI$11
+    eventmangementsystem.gui.StaffShiftGUI$12
+    eventmangementsystem.gui.StaffShiftGUI$2
+    eventmangementsystem.gui.StaffShiftGUI$3
+    eventmangementsystem.gui.StaffShiftGUI$4
+    eventmangementsystem.gui.StaffShiftGUI$5
+    eventmangementsystem.gui.StaffShiftGUI$6
+    eventmangementsystem.gui.StaffShiftGUI$7
+    eventmangementsystem.gui.StaffShiftGUI$8
+    eventmangementsystem.gui.StaffShiftGUI$9
+    eventmangementsystem.gui.StartWindow
+    eventmangementsystem.gui.StartWindow$1
+    eventmangementsystem.gui.StartWindow$2
+    eventmangementsystem.gui.StartWindow$3
+    eventmangementsystem.gui.SystemHealthPanel
+    eventmangementsystem.gui.SystemHealthPanel$1
+    eventmangementsystem.gui.SystemHealthPanel$2
+    eventmangementsystem.gui.SystemHealthPanel$3
+    eventmangementsystem.gui.SystemHealthPanel$4
+    eventmangementsystem.gui.SystemHealthPanel$5
+    eventmangementsystem.gui.SystemHealthPanel$6
+    eventmangementsystem.gui.SystemHealthPanel$7
+    eventmangementsystem.gui.SystemHealthPanel$8
+    eventmangementsystem.gui.SystemHealthPanel$9
+    eventmangementsystem.gui.TeamScreenPage
+    eventmangementsystem.gui.TicketBookingPanel
+    eventmangementsystem.gui.TicketBookingPanel$1
+    eventmangementsystem.gui.TicketBookingPanel$2
+    eventmangementsystem.gui.TicketBookingPanel$3
+    eventmangementsystem.gui.TicketBookingPanel$4
+    eventmangementsystem.gui.TicketBookingPanel$5
+    eventmangementsystem.gui.TicketBookingPanel$6
+    eventmangementsystem.gui.TicketInventoryPanel
+    eventmangementsystem.gui.TicketInventoryPanel$1
+    eventmangementsystem.gui.TicketInventoryPanel$2
+    eventmangementsystem.gui.TicketInventoryPanel$3
+    eventmangementsystem.gui.TicketInventoryPanel$4
+    eventmangementsystem.gui.TicketInventoryPanel$5
+    eventmangementsystem.gui.TicketInventoryPanel$6
+    eventmangementsystem.gui.TicketInventoryPanel$7
+    eventmangementsystem.gui.UITheme
+    eventmangementsystem.gui.UITheme$1
+    eventmangementsystem.gui.UITheme$2
+    eventmangementsystem.gui.UITheme$3
+    eventmangementsystem.gui.UITheme$4
+    eventmangementsystem.gui.UserManagementPanel
+    eventmangementsystem.gui.UserManagementPanel$1
+    eventmangementsystem.gui.UserManagementPanel$10
+    eventmangementsystem.gui.UserManagementPanel$11
+    eventmangementsystem.gui.UserManagementPanel$12
+    eventmangementsystem.gui.UserManagementPanel$13
+    eventmangementsystem.gui.UserManagementPanel$14
+    eventmangementsystem.gui.UserManagementPanel$15
+    eventmangementsystem.gui.UserManagementPanel$16
+    eventmangementsystem.gui.UserManagementPanel$17
+    eventmangementsystem.gui.UserManagementPanel$2
+    eventmangementsystem.gui.UserManagementPanel$3
+    eventmangementsystem.gui.UserManagementPanel$4
+    eventmangementsystem.gui.UserManagementPanel$5
+    eventmangementsystem.gui.UserManagementPanel$6
+    eventmangementsystem.gui.UserManagementPanel$7
+    eventmangementsystem.gui.UserManagementPanel$8
+    eventmangementsystem.gui.UserManagementPanel$9
+    eventmangementsystem.gui.ValidationResultsPanel
+    eventmangementsystem.gui.ValidationResultsPanel$1
+    eventmangementsystem.gui.ValidationResultsPanel$2
+    eventmangementsystem.gui.ValidationResultsPanel$3
+    eventmangementsystem.gui.ValidationResultsPanel$4
+    eventmangementsystem.gui.ValidationResultsPanel$5
+    eventmangementsystem.gui.WaitingListPanel
+    eventmangementsystem.gui.WaitingListPanel$1
+    eventmangementsystem.gui.WaitingListPanel$2
+    eventmangementsystem.gui.WaitingListPanel$3
+    eventmangementsystem.gui.WaitingListPanel$4
+    eventmangementsystem.gui.WaitingListPanel$5
+    eventmangementsystem.gui.WaitingListPanel$6
+    eventmangementsystem.gui.ZoneAccessGUI
+    eventmangementsystem.gui.ZoneAccessGUI$1
+    eventmangementsystem.gui.ZoneAccessGUI$10
+    eventmangementsystem.gui.ZoneAccessGUI$2
+    eventmangementsystem.gui.ZoneAccessGUI$3
+    eventmangementsystem.gui.ZoneAccessGUI$4
+    eventmangementsystem.gui.ZoneAccessGUI$5
+    eventmangementsystem.gui.ZoneAccessGUI$6
+    eventmangementsystem.gui.ZoneAccessGUI$7
+    eventmangementsystem.gui.ZoneAccessGUI$8
+    eventmangementsystem.gui.ZoneAccessGUI$9
+
+Depends Upon:
+    com.mongodb
+    eventmangementsystem.booking
+    eventmangementsystem.checkin
+    eventmangementsystem.db
+    eventmangementsystem.event
+    eventmangementsystem.model
+    eventmangementsystem.payment
+    eventmangementsystem.rmi.client
+    eventmangementsystem.rmi.dto
+    eventmangementsystem.rmi.interfaces
+    eventmangementsystem.util
+    java.awt
+    java.awt.datatransfer
+    java.awt.event
+    java.beans
+    java.io
+    java.lang
+    java.lang.invoke
+    java.lang.runtime
+    java.math
+    java.net
+    java.nio.charset
+    java.nio.file
+    java.rmi
+    java.text
+    java.time
+    java.time.format
+    java.util
+    java.util.concurrent
+    java.util.function
+    java.util.logging
+    java.util.regex
+    java.util.stream
+    javax.swing
+    javax.swing.border
+    javax.swing.event
+    javax.swing.plaf
+    javax.swing.plaf.basic
+    javax.swing.table
+    javax.swing.text
+
+Used By:
+    eventmangementsystem
+
+--------------------------------------------------
+- Package: eventmangementsystem.model
+--------------------------------------------------
+
+Stats:
+    Total Classes: 16
+    Concrete Classes: 16
+    Abstract Classes: 0
+
+    Ca: 12
+    Ce: 7
+
+    A: 0
+    I: 0.37
+    D: 0.63
+
+Abstract Classes:
+
+Concrete Classes:
+    eventmangementsystem.model.Admin
+    eventmangementsystem.model.Attendee
+    eventmangementsystem.model.Booking
+    eventmangementsystem.model.BookingItem
+    eventmangementsystem.model.CheckInRecord
+    eventmangementsystem.model.EntranceStaff
+    eventmangementsystem.model.Equipment
+    eventmangementsystem.model.Event
+    eventmangementsystem.model.EventOrganizer
+    eventmangementsystem.model.EventZone
+    eventmangementsystem.model.GroupInvitation
+    eventmangementsystem.model.StaffShift
+    eventmangementsystem.model.Ticket
+    eventmangementsystem.model.TicketType
+    eventmangementsystem.model.User
+    eventmangementsystem.model.Venue
+
+Depends Upon:
+    eventmangementsystem.util
+    java.io
+    java.lang
+    java.lang.invoke
+    java.time
+    java.time.format
+    java.util
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.auth
+    eventmangementsystem.booking
+    eventmangementsystem.checkin
+    eventmangementsystem.db
+    eventmangementsystem.event
+    eventmangementsystem.gui
+    eventmangementsystem.payment
+    eventmangementsystem.rmi
+    eventmangementsystem.rmi.client
+    eventmangementsystem.rmi.interfaces
+    eventmangementsystem.staff
+
+--------------------------------------------------
+- Package: eventmangementsystem.payment
+--------------------------------------------------
+
+Stats:
+    Total Classes: 20
+    Concrete Classes: 17
+    Abstract Classes: 3
+
+    Ca: 4
+    Ce: 28
+
+    A: 0.15
+    I: 0.88
+    D: 0.02
+
+Abstract Classes:
+    eventmangementsystem.payment.CheckoutPaymentHandler
+    eventmangementsystem.payment.DiscountStrategy
+    eventmangementsystem.payment.EventifyBackend
+
+Concrete Classes:
+    eventmangementsystem.payment.CheckoutService
+    eventmangementsystem.payment.DatabaseEventifyBackend
+    eventmangementsystem.payment.EarlyBirdDiscountStrategy
+    eventmangementsystem.payment.EventifyBackend$Feature
+    eventmangementsystem.payment.GroupDiscountStrategy
+    eventmangementsystem.payment.IntegrationStatus
+    eventmangementsystem.payment.IntegrationStatus$1
+    eventmangementsystem.payment.LiveEventifyBackend
+    eventmangementsystem.payment.LiveEventifyBackend$1
+    eventmangementsystem.payment.Payment
+    eventmangementsystem.payment.PaymentProcessor
+    eventmangementsystem.payment.PaymentRecordsRepository
+    eventmangementsystem.payment.PromotionManager
+    eventmangementsystem.payment.PromotionRule
+    eventmangementsystem.payment.Refund
+    eventmangementsystem.payment.SimulatedPaymentGateway
+    eventmangementsystem.payment.VoucherDiscountStrategy
+
+Depends Upon:
+    com.mongodb
+    com.mongodb.client
+    com.mongodb.client.model
+    eventmangementsystem.audit
+    eventmangementsystem.auth
+    eventmangementsystem.booking
+    eventmangementsystem.db
+    eventmangementsystem.event
+    eventmangementsystem.model
+    eventmangementsystem.rmi.dto
+    eventmangementsystem.rmi.interfaces
+    eventmangementsystem.util
+    java.io
+    java.lang
+    java.lang.invoke
+    java.lang.reflect
+    java.nio.charset
+    java.security
+    java.time
+    java.time.format
+    java.util
+    java.util.concurrent
+    java.util.function
+    java.util.regex
+    javax.crypto
+    javax.crypto.spec
+    org.bson
+    org.bson.conversions
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.gui
+    eventmangementsystem.rmi
+    eventmangementsystem.rmi.client
+
+--------------------------------------------------
+- Package: eventmangementsystem.rmi
+--------------------------------------------------
+
+Stats:
+    Total Classes: 14
+    Concrete Classes: 14
+    Abstract Classes: 0
+
+    Ca: 0
+    Ce: 29
+
+    A: 0
+    I: 1
+    D: 0
+
+Abstract Classes:
+
+Concrete Classes:
+    eventmangementsystem.rmi.AdministrationRemoteEndpoint
+    eventmangementsystem.rmi.ApplicationServices
+    eventmangementsystem.rmi.BookingRemoteEndpoint
+    eventmangementsystem.rmi.CheckInRemoteFacade
+    eventmangementsystem.rmi.CheckInRuntime
+    eventmangementsystem.rmi.CommerceRemoteEndpoint
+    eventmangementsystem.rmi.EventChangeFeed
+    eventmangementsystem.rmi.EventManagementServer
+    eventmangementsystem.rmi.EventManagementServer$AuthenticationRemoteEndpoint
+    eventmangementsystem.rmi.EventManagementServer$HealthRemoteEndpoint
+    eventmangementsystem.rmi.EventOperationsRemoteEndpoint
+    eventmangementsystem.rmi.PaymentRemoteAdapter
+    eventmangementsystem.rmi.RemoteRequestGate
+    eventmangementsystem.rmi.RequestSession
+
+Depends Upon:
+    eventmangementsystem.analytics
+    eventmangementsystem.audit
+    eventmangementsystem.auth
+    eventmangementsystem.booking
+    eventmangementsystem.checkin
+    eventmangementsystem.db
+    eventmangementsystem.event
+    eventmangementsystem.model
+    eventmangementsystem.payment
+    eventmangementsystem.rmi.dto
+    eventmangementsystem.rmi.interfaces
+    eventmangementsystem.staff
+    eventmangementsystem.util
+    java.io
+    java.lang
+    java.lang.invoke
+    java.net
+    java.nio
+    java.nio.charset
+    java.rmi
+    java.rmi.registry
+    java.rmi.server
+    java.security
+    java.time
+    java.time.format
+    java.time.temporal
+    java.util
+    java.util.concurrent
+    java.util.function
+
+Used By:
+    Not used by any packages.
+
+--------------------------------------------------
+- Package: eventmangementsystem.rmi.client
+--------------------------------------------------
+
+Stats:
+    Total Classes: 21
+    Concrete Classes: 20
+    Abstract Classes: 1
+
+    Ca: 1
+    Ce: 15
+
+    A: 0.05
+    I: 0.94
+    D: 0.01
+
+Abstract Classes:
+    eventmangementsystem.rmi.client.RemoteEventifyBackend$Call
+
+Concrete Classes:
+    eventmangementsystem.rmi.client.AttendanceDashboardServiceClient
+    eventmangementsystem.rmi.client.BookingHistoryServiceClient
+    eventmangementsystem.rmi.client.BookingManagerClient
+    eventmangementsystem.rmi.client.CancellationManagerClient
+    eventmangementsystem.rmi.client.EntranceStaffManagerClient
+    eventmangementsystem.rmi.client.EventCatalogClient
+    eventmangementsystem.rmi.client.EventChangePoller
+    eventmangementsystem.rmi.client.EventManagerClient
+    eventmangementsystem.rmi.client.EventReportGeneratorClient
+    eventmangementsystem.rmi.client.NotificationServiceClient
+    eventmangementsystem.rmi.client.RemoteEventifyBackend
+    eventmangementsystem.rmi.client.RemoteFailure
+    eventmangementsystem.rmi.client.RemoteServiceLocator
+    eventmangementsystem.rmi.client.ResourceAllocatorClient
+    eventmangementsystem.rmi.client.SeatReservationManagerClient
+    eventmangementsystem.rmi.client.StaffShiftSchedulerClient
+    eventmangementsystem.rmi.client.TicketInventoryManagerClient
+    eventmangementsystem.rmi.client.TicketIssuerClient
+    eventmangementsystem.rmi.client.WaitingListManagerClient
+    eventmangementsystem.rmi.client.ZoneAccessManagerClient
+
+Depends Upon:
+    eventmangementsystem.event
+    eventmangementsystem.model
+    eventmangementsystem.payment
+    eventmangementsystem.rmi.dto
+    eventmangementsystem.rmi.interfaces
+    eventmangementsystem.util
+    java.awt.event
+    java.lang
+    java.lang.invoke
+    java.rmi
+    java.rmi.registry
+    java.time
+    java.util
+    java.util.function
+    javax.swing
+
+Used By:
+    eventmangementsystem.gui
+
+--------------------------------------------------
+- Package: eventmangementsystem.rmi.dto
+--------------------------------------------------
+
+Stats:
+    Total Classes: 16
+    Concrete Classes: 16
+    Abstract Classes: 0
+
+    Ca: 6
+    Ce: 6
+
+    A: 0
+    I: 0.5
+    D: 0.5
+
+Abstract Classes:
+
+Concrete Classes:
+    eventmangementsystem.rmi.dto.CachedStaffAssignmentDTO
+    eventmangementsystem.rmi.dto.CachedTicketDTO
+    eventmangementsystem.rmi.dto.EventifyViews
+    eventmangementsystem.rmi.dto.EventifyViews$BookingPreview
+    eventmangementsystem.rmi.dto.EventifyViews$DashboardStats
+    eventmangementsystem.rmi.dto.EventifyViews$PaymentView
+    eventmangementsystem.rmi.dto.EventifyViews$PromotionView
+    eventmangementsystem.rmi.dto.EventifyViews$RefundView
+    eventmangementsystem.rmi.dto.EventifyViews$RefundableInfo
+    eventmangementsystem.rmi.dto.EventifyViews$TicketLine
+    eventmangementsystem.rmi.dto.OfflineCheckInBatchDTO
+    eventmangementsystem.rmi.dto.OfflineCheckInRecordDTO
+    eventmangementsystem.rmi.dto.ScanRequestDTO
+    eventmangementsystem.rmi.dto.ScanResultDTO
+    eventmangementsystem.rmi.dto.SynchronizationResultDTO
+    eventmangementsystem.rmi.dto.ValidationCacheDTO
+
+Depends Upon:
+    java.io
+    java.lang
+    java.lang.invoke
+    java.lang.runtime
+    java.time
+    java.util
+
+Used By:
+    eventmangementsystem.checkin
+    eventmangementsystem.gui
+    eventmangementsystem.payment
+    eventmangementsystem.rmi
+    eventmangementsystem.rmi.client
+    eventmangementsystem.rmi.interfaces
+
+--------------------------------------------------
+- Package: eventmangementsystem.rmi.interfaces
+--------------------------------------------------
+
+Stats:
+    Total Classes: 9
+    Concrete Classes: 1
+    Abstract Classes: 8
+
+    Ca: 5
+    Ce: 6
+
+    A: 0.89
+    I: 0.55
+    D: 0.43
+
+Abstract Classes:
+    eventmangementsystem.rmi.interfaces.RemoteAdministrationService
+    eventmangementsystem.rmi.interfaces.RemoteAuthenticationService
+    eventmangementsystem.rmi.interfaces.RemoteBookingService
+    eventmangementsystem.rmi.interfaces.RemoteCheckInService
+    eventmangementsystem.rmi.interfaces.RemoteCommerceService
+    eventmangementsystem.rmi.interfaces.RemoteEventOperationsService
+    eventmangementsystem.rmi.interfaces.RemoteHealthService
+    eventmangementsystem.rmi.interfaces.RemotePaymentService
+
+Concrete Classes:
+    eventmangementsystem.rmi.interfaces.RemoteServiceNames
+
+Depends Upon:
+    eventmangementsystem.model
+    eventmangementsystem.rmi.dto
+    java.lang
+    java.rmi
+    java.time
+    java.util
+
+Used By:
+    eventmangementsystem.checkin
+    eventmangementsystem.gui
+    eventmangementsystem.payment
+    eventmangementsystem.rmi
+    eventmangementsystem.rmi.client
+
+--------------------------------------------------
+- Package: eventmangementsystem.staff
+--------------------------------------------------
+
+Stats:
+    Total Classes: 9
+    Concrete Classes: 9
+    Abstract Classes: 0
+
+    Ca: 3
+    Ce: 14
+
+    A: 0
+    I: 0.82
+    D: 0.18
+
+Abstract Classes:
+
+Concrete Classes:
+    eventmangementsystem.staff.EntranceStaffManager
+    eventmangementsystem.staff.EntranceStaffManager$EventStaffRecord
+    eventmangementsystem.staff.EntranceStaffManager$StaffStatusRecord
+    eventmangementsystem.staff.ResourceAllocator
+    eventmangementsystem.staff.ResourceAllocator$AllocationRecord
+    eventmangementsystem.staff.ResourceAllocator$DeviceRecord
+    eventmangementsystem.staff.StaffShiftScheduler
+    eventmangementsystem.staff.ZoneAccessManager
+    eventmangementsystem.staff.ZoneAccessManager$GrantRecord
+
+Depends Upon:
+    com.mongodb
+    eventmangementsystem.auth
+    eventmangementsystem.booking
+    eventmangementsystem.db
+    eventmangementsystem.event
+    eventmangementsystem.model
+    eventmangementsystem.util
+    java.io
+    java.lang
+    java.lang.invoke
+    java.time
+    java.time.format
+    java.util
+    java.util.function
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.checkin
+    eventmangementsystem.rmi
+
+--------------------------------------------------
+- Package: eventmangementsystem.util
+--------------------------------------------------
+
+Stats:
+    Total Classes: 2
+    Concrete Classes: 2
+    Abstract Classes: 0
+
+    Ca: 13
+    Ce: 6
+
+    A: 0
+    I: 0.32
+    D: 0.68
+
+Abstract Classes:
+
+Concrete Classes:
+    eventmangementsystem.util.FriendlyErrors
+    eventmangementsystem.util.KeyValuePair
+
+Depends Upon:
+    com.mongodb
+    java.io
+    java.lang
+    java.lang.invoke
+    java.rmi
+    java.util
+
+Used By:
+    eventmangementsystem.analytics
+    eventmangementsystem.audit
+    eventmangementsystem.auth
+    eventmangementsystem.booking
+    eventmangementsystem.checkin
+    eventmangementsystem.db
+    eventmangementsystem.event
+    eventmangementsystem.gui
+    eventmangementsystem.model
+    eventmangementsystem.payment
+    eventmangementsystem.rmi
+    eventmangementsystem.rmi.client
+    eventmangementsystem.staff
+
+--------------------------------------------------
+- Package: java.awt
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.awt.datatransfer
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.awt.event
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.beans
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.io
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.lang
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.lang.invoke
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.lang.reflect
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.lang.runtime
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.math
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.net
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.nio
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.nio.charset
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.nio.file
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.rmi
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.rmi.registry
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.rmi.server
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.security
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.security.spec
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.text
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.time
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.time.format
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.time.temporal
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.util
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.util.concurrent
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.util.function
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.util.logging
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.util.regex
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: java.util.stream
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: javax.crypto
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: javax.crypto.spec
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: javax.swing
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: javax.swing.border
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: javax.swing.event
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: javax.swing.plaf
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: javax.swing.plaf.basic
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: javax.swing.table
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: javax.swing.text
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: org.bson
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+--------------------------------------------------
+- Package: org.bson.conversions
+--------------------------------------------------
+No stats available: package referenced, but not analyzed.
+
+
+--------------------------------------------------
+- Package Dependency Cycles:
+--------------------------------------------------
+
+
+--------------------------------------------------
+- Summary:
+--------------------------------------------------
+
+Name, Class Count, Abstract Class Count, Ca, Ce, A, I, D, V:
+
+com.google.gson,0,0,4,0,0,0,1,1
+com.google.gson.stream,0,0,1,0,0,0,1,1
+com.mongodb,0,0,8,0,0,0,1,1
+com.mongodb.client,0,0,3,0,0,0,1,1
+com.mongodb.client.model,0,0,3,0,0,0,1,1
+com.mongodb.client.model.changestream,0,0,1,0,0,0,1,1
+com.mongodb.client.result,0,0,2,0,0,0,1,1
+com.mongodb.connection,0,0,2,0,0,0,1,1
+eventmangementsystem,1,0,0,2,0,1,0,1
+eventmangementsystem.analytics,4,0,1,20,0,0.95,0.05,1
+eventmangementsystem.audit,2,0,5,8,0,0.62,0.38,1
+eventmangementsystem.auth,5,1,6,15,0.2,0.71,0.09,1
+eventmangementsystem.booking,22,2,5,14,0.09,0.74,0.17,1
+eventmangementsystem.checkin,24,2,3,29,0.08,0.91,0.01,1
+eventmangementsystem.db,8,0,10,19,0,0.66,0.34,1
+eventmangementsystem.event,10,6,8,15,0.6,0.65,0.25,1
+eventmangementsystem.gui,342,7,1,40,0.02,0.98,0,1
+eventmangementsystem.model,16,0,12,7,0,0.37,0.63,1
+eventmangementsystem.payment,20,3,4,28,0.15,0.88,0.02,1
+eventmangementsystem.rmi,14,0,0,29,0,1,0,1
+eventmangementsystem.rmi.client,21,1,1,15,0.05,0.94,0.01,1
+eventmangementsystem.rmi.dto,16,0,6,6,0,0.5,0.5,1
+eventmangementsystem.rmi.interfaces,9,8,5,6,0.89,0.55,0.43,1
+eventmangementsystem.staff,9,0,3,14,0,0.82,0.18,1
+eventmangementsystem.util,2,0,13,6,0,0.32,0.68,1
+java.awt,0,0,1,0,0,0,1,1
+java.awt.datatransfer,0,0,1,0,0,0,1,1
+java.awt.event,0,0,2,0,0,0,1,1
+java.beans,0,0,1,0,0,0,1,1
+java.io,0,0,12,0,0,0,1,1
+java.lang,0,0,17,0,0,0,1,1
+java.lang.invoke,0,0,15,0,0,0,1,1
+java.lang.reflect,0,0,2,0,0,0,1,1
+java.lang.runtime,0,0,3,0,0,0,1,1
+java.math,0,0,1,0,0,0,1,1
+java.net,0,0,2,0,0,0,1,1
+java.nio,0,0,1,0,0,0,1,1
+java.nio.charset,0,0,7,0,0,0,1,1
+java.nio.file,0,0,1,0,0,0,1,1
+java.rmi,0,0,6,0,0,0,1,1
+java.rmi.registry,0,0,2,0,0,0,1,1
+java.rmi.server,0,0,1,0,0,0,1,1
+java.security,0,0,5,0,0,0,1,1
+java.security.spec,0,0,1,0,0,0,1,1
+java.text,0,0,1,0,0,0,1,1
+java.time,0,0,15,0,0,0,1,1
+java.time.format,0,0,7,0,0,0,1,1
+java.time.temporal,0,0,3,0,0,0,1,1
+java.util,0,0,16,0,0,0,1,1
+java.util.concurrent,0,0,7,0,0,0,1,1
+java.util.function,0,0,10,0,0,0,1,1
+java.util.logging,0,0,1,0,0,0,1,1
+java.util.regex,0,0,2,0,0,0,1,1
+java.util.stream,0,0,3,0,0,0,1,1
+javax.crypto,0,0,3,0,0,0,1,1
+javax.crypto.spec,0,0,3,0,0,0,1,1
+javax.swing,0,0,2,0,0,0,1,1
+javax.swing.border,0,0,1,0,0,0,1,1
+javax.swing.event,0,0,1,0,0,0,1,1
+javax.swing.plaf,0,0,1,0,0,0,1,1
+javax.swing.plaf.basic,0,0,1,0,0,0,1,1
+javax.swing.table,0,0,1,0,0,0,1,1
+javax.swing.text,0,0,1,0,0,0,1,1
+org.bson,0,0,3,0,0,0,1,1
+org.bson.conversions,0,0,3,0,0,0,1,1
