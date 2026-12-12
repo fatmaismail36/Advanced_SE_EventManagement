@@ -103,7 +103,7 @@
           <Color blue="d1" green="b4" id="Active Caption" palette="2" red="99" type="palette"/>
         </Property>
       </Properties>
-    
+
       <Layout>
         <DimensionLayout dim="0">
           <Group type="103" groupAlignment="0" attributes="0">
@@ -143,28 +143,22 @@
         </Component>
         <Component class="javax.swing.JLabel" name="lblHeaderSub">
           <Properties>
-            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-              <Font name="Segoe UI" size="12" style="0"/>
-            </Property>
             <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
               <Color blue="33" green="33" red="33" type="rgb"/>
             </Property>
-            <Property name="text" type="java.lang.String" value="Andro's part: find events, book tickets, manage bookings, tickets and the waiting list"/>
+            <Property name="text" type="java.lang.String" value="Andro&apos;s part: find events, book tickets, manage bookings, tickets and the waiting list"/>
           </Properties>
         </Component>
       </SubComponents>
     </Container>
     <Component class="javax.swing.JLabel" name="lblAttendee">
       <Properties>
-        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-          <Font name="Segoe UI" size="12" style="0"/>
-        </Property>
         <Property name="text" type="java.lang.String" value="Attendee ID:"/>
       </Properties>
     </Component>
     <Component class="javax.swing.JTextField" name="txtAttendeeId">
       <Properties>
-        <Property name="toolTipText" type="java.lang.String" value="Your attendee ID (sign-in comes with the user accounts part)"/>
+        <Property name="toolTipText" type="java.lang.String" value="Your user ID (from your sign-in)"/>
       </Properties>
     </Component>
     <Component class="javax.swing.JButton" name="btnNotifications">
@@ -287,7 +281,7 @@
       </Events>
     </Component>
     <Container class="javax.swing.JPanel" name="pnlContent">
-    
+
       <Layout>
         <DimensionLayout dim="0">
           <Group type="103" groupAlignment="0" attributes="0">

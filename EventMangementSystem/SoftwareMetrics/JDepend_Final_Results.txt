@@ -1,5 +1,3 @@
-JDepend 2.10 text report - AFTER refactoring (branch refactor/software-quality). Same command and scope as JDepend_Before.txt.
-
 
 --------------------------------------------------
 - Package: com.google.gson
